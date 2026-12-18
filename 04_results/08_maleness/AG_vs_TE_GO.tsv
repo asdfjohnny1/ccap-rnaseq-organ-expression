@@ -1,0 +1,181 @@
+ontology	GO.ID	Term	Annotated	Significant	Expected	weight01_fisher	direction
+BP	GO:0002181	cytoplasmic translation	117	88	38.39	< 1e-30	up
+BP	GO:0006614	SRP-dependent cotranslational protein ta...	63	55	20.67	1.1e-23	up
+BP	GO:0016310	phosphorylation	1111	385	364.54	2.0e-23	up
+BP	GO:0070972	protein localization to endoplasmic reti...	87	69	28.55	2.9e-19	up
+BP	GO:0043604	amide biosynthetic process	409	233	134.2	7.0e-18	up
+BP	GO:0043043	peptide biosynthetic process	376	196	123.37	1.0e-17	up
+BP	GO:0046034	ATP metabolic process	215	137	70.54	9.3e-17	up
+BP	GO:0098656	monoatomic anion transmembrane transport	237	140	77.76	4.8e-15	up
+BP	GO:0009167	purine ribonucleoside monophosphate meta...	203	131	66.61	6.1e-15	up
+BP	GO:0006413	translational initiation	142	84	46.59	2.5e-14	up
+BP	GO:0006120	mitochondrial electron transport, NADH t...	48	41	15.75	9.0e-14	up
+BP	GO:0000184	nuclear-transcribed mRNA catabolic proce...	83	57	27.23	2.0e-11	up
+BP	GO:0032981	mitochondrial respiratory chain complex ...	51	40	16.73	2.6e-11	up
+BP	GO:0072657	protein localization to membrane	359	140	117.79	1.4e-10	up
+BP	GO:1902600	proton transmembrane transport	120	85	39.37	2.8e-09	up
+BP	GO:1905039	carboxylic acid transmembrane transport	130	84	42.65	2.4e-08	up
+BP	GO:0009168	purine ribonucleoside monophosphate bios...	78	49	25.59	3.4e-08	up
+BP	GO:0006749	glutathione metabolic process	54	37	17.72	4.4e-08	up
+BP	GO:0006886	intracellular protein transport	677	239	222.13	6.0e-08	up
+BP	GO:0006518	peptide metabolic process	459	249	150.6	1.7e-07	up
+BP	GO:0055085	transmembrane transport	877	418	287.76	2.1e-07	up
+BP	GO:0016999	antibiotic metabolic process	98	63	32.16	2.6e-07	up
+BP	GO:0015985	energy coupled proton transport, down el...	26	21	8.53	6.6e-07	up
+BP	GO:0042776	proton motive force-driven mitochondrial...	14	13	4.59	4.9e-06	up
+BP	GO:0008209	androgen metabolic process	29	22	9.52	4.9e-06	up
+BP	GO:0022900	electron transport chain	152	105	49.87	9.7e-06	up
+BP	GO:0006635	fatty acid beta-oxidation	69	44	22.64	1.4e-05	up
+BP	GO:0000028	ribosomal small subunit assembly	19	16	6.23	1.5e-05	up
+BP	GO:0033617	mitochondrial cytochrome c oxidase assem...	20	16	6.56	2.0e-05	up
+BP	GO:0006101	citrate metabolic process	44	28	14.44	2.6e-05	up
+MF	GO:0003735	structural constituent of ribosome	157	119	53.11	1.7e-27	up
+MF	GO:0008509	monoatomic anion transmembrane transport...	208	121	70.36	1.7e-11	up
+MF	GO:0008137	NADH dehydrogenase (ubiquinone) activity	34	29	11.5	7.8e-10	up
+MF	GO:0050136	NADH dehydrogenase (quinone) (non-electr...	34	29	11.5	7.8e-10	up
+MF	GO:0015318	inorganic molecular entity transmembrane...	516	272	174.55	1.2e-06	up
+MF	GO:0022857	transmembrane transporter activity	658	353	222.59	1.9e-06	up
+MF	GO:0005496	steroid binding	52	30	17.59	1.6e-05	up
+MF	GO:0004364	glutathione transferase activity	29	21	9.81	2.4e-05	up
+MF	GO:0015020	glucuronosyltransferase activity	31	22	10.49	4.3e-05	up
+MF	GO:0032559	adenyl ribonucleotide binding	241	95	81.53	5.3e-05	up
+MF	GO:0008121	quinol-cytochrome-c reductase activity	9	9	3.04	5.7e-05	up
+MF	GO:0005351	carbohydrate:proton symporter activity	22	17	7.44	8.6e-05	up
+MF	GO:0015149	hexose transmembrane transporter activit...	22	17	7.44	8.6e-05	up
+MF	GO:0008028	monocarboxylic acid transmembrane transp...	30	22	10.15	0.00013	up
+MF	GO:0016675	oxidoreductase activity, acting on a hem...	21	16	7.1	0.00020	up
+MF	GO:0004129	cytochrome-c oxidase activity	20	15	6.77	0.00020	up
+MF	GO:0005536	D-glucose binding	10	9	3.38	0.00040	up
+MF	GO:0030170	pyridoxal phosphate binding	19	14	6.43	0.00044	up
+MF	GO:0009055	electron transfer activity	105	78	35.52	0.00048	up
+MF	GO:0005326	neurotransmitter transmembrane transport...	33	22	11.16	0.00101	up
+MF	GO:0003954	NADH dehydrogenase activity	43	37	14.55	0.00101	up
+MF	GO:0005507	copper ion binding	27	17	9.13	0.00101	up
+MF	GO:0008670	2,4-dienoyl-CoA reductase (NADPH) activi...	9	8	3.04	0.00107	up
+MF	GO:0016491	oxidoreductase activity	477	267	161.36	0.00143	up
+MF	GO:0070180	large ribosomal subunit rRNA binding	6	6	2.03	0.00149	up
+MF	GO:0004046	aminoacylase activity	6	6	2.03	0.00149	up
+MF	GO:0000062	fatty-acyl-CoA binding	16	13	5.41	0.00152	up
+MF	GO:0034041	ABC-type sterol transporter activity	11	9	3.72	0.00153	up
+MF	GO:0043531	ADP binding	27	17	9.13	0.00181	up
+MF	GO:0004303	estradiol 17-beta-dehydrogenase [NAD(P)+...	13	10	4.4	0.00186	up
+CC	GO:0098800	inner mitochondrial membrane protein com...	127	98	41.75	2.0e-24	up
+CC	GO:0022625	cytosolic large ribosomal subunit	55	50	18.08	2.6e-19	up
+CC	GO:0005759	mitochondrial matrix	344	206	113.09	6.3e-19	up
+CC	GO:0005743	mitochondrial inner membrane	353	230	116.05	4.2e-15	up
+CC	GO:0045271	respiratory chain complex I	48	42	15.78	5.0e-15	up
+CC	GO:0022627	cytosolic small ribosomal subunit	37	33	12.16	1.4e-12	up
+CC	GO:0098556	cytoplasmic side of rough endoplasmic re...	16	16	5.26	1.8e-08	up
+CC	GO:0043209	myelin sheath	124	68	40.76	2.9e-08	up
+CC	GO:0045275	respiratory chain complex III	12	12	3.94	1.6e-06	up
+CC	GO:0005777	peroxisome	118	74	38.79	2.3e-06	up
+CC	GO:0033181	plasma membrane proton-transporting V-ty...	17	15	5.59	3.6e-06	up
+CC	GO:0005789	endoplasmic reticulum membrane	464	209	152.54	6.4e-06	up
+CC	GO:0045259	proton-transporting ATP synthase complex	21	17	6.9	8.1e-06	up
+CC	GO:1990204	oxidoreductase complex	100	84	32.87	1.2e-05	up
+CC	GO:0005739	mitochondrion	1020	547	335.32	4.7e-05	up
+CC	GO:0005758	mitochondrial intermembrane space	50	31	16.44	5.2e-05	up
+CC	GO:0042645	mitochondrial nucleoid	28	20	9.2	7.2e-05	up
+CC	GO:0005782	peroxisomal matrix	40	25	13.15	0.00011	up
+CC	GO:0098798	mitochondrial protein-containing complex	251	169	82.51	0.00022	up
+CC	GO:0045277	respiratory chain complex IV	19	14	6.25	0.00032	up
+CC	GO:0034663	endoplasmic reticulum chaperone complex	21	15	6.9	0.00033	up
+CC	GO:0033178	proton-transporting two-sector ATPase co...	19	16	6.25	0.00085	up
+CC	GO:0033177	proton-transporting two-sector ATPase co...	21	16	6.9	0.00120	up
+CC	GO:0005778	peroxisomal membrane	38	22	12.49	0.00128	up
+CC	GO:0000221	vacuolar proton-transporting V-type ATPa...	10	8	3.29	0.00306	up
+CC	GO:0070069	cytochrome complex	46	35	15.12	0.00323	up
+CC	GO:0045169	fusome	31	18	10.19	0.00336	up
+CC	GO:0005762	mitochondrial large ribosomal subunit	52	27	17.09	0.00337	up
+CC	GO:0035577	azurophil granule membrane	29	17	9.53	0.00378	up
+CC	GO:0045254	pyruvate dehydrogenase complex	5	5	1.64	0.00383	up
+BP	GO:0044703	multi-organism reproductive process	1350	563	444.32	8.9e-14	down
+BP	GO:0003341	cilium movement	116	90	38.18	4.2e-10	down
+BP	GO:0032501	multicellular organismal process	4594	1624	1512	1.1e-07	down
+BP	GO:0022412	cellular process involved in reproductio...	1006	412	331.1	1.2e-07	down
+BP	GO:0036159	inner dynein arm assembly	14	14	4.61	1.7e-07	down
+BP	GO:0051674	localization of cell	654	276	215.25	2.0e-07	down
+BP	GO:0071103	DNA conformation change	170	91	55.95	2.6e-07	down
+BP	GO:1905515	non-motile cilium assembly	55	39	18.1	3.1e-07	down
+BP	GO:0050911	detection of chemical stimulus involved ...	31	24	10.2	4.6e-07	down
+BP	GO:0035082	axoneme assembly	66	61	21.72	1.4e-06	down
+BP	GO:0030317	flagellated sperm motility	66	45	21.72	1.5e-06	down
+BP	GO:0007288	sperm axoneme assembly	20	17	6.58	2.3e-06	down
+BP	GO:0032989	cellular anatomical entity morphogenesis	882	347	290.29	2.4e-06	down
+BP	GO:0051641	cellular localization	2035	633	669.77	2.5e-06	down
+BP	GO:0036158	outer dynein arm assembly	17	15	5.6	3.7e-06	down
+BP	GO:0007140	male meiotic nuclear division	92	57	30.28	5.4e-06	down
+BP	GO:0044458	motile cilium assembly	42	36	13.82	5.5e-06	down
+BP	GO:0007283	spermatogenesis	440	214	144.82	5.6e-06	down
+BP	GO:0031503	protein-containing complex localization	190	92	62.53	7.1e-06	down
+BP	GO:0003351	epithelial cilium movement involved in e...	19	18	6.25	1.4e-05	down
+BP	GO:0051649	establishment of localization in cell	1657	480	545.36	2.1e-05	down
+BP	GO:0040011	locomotion	1255	488	413.05	2.2e-05	down
+BP	GO:0060271	cilium assembly	239	165	78.66	2.4e-05	down
+BP	GO:0035735	intraciliary transport involved in ciliu...	26	19	8.56	3.2e-05	down
+BP	GO:0042756	drinking behavior	12	11	3.95	4.1e-05	down
+BP	GO:0007157	heterophilic cell-cell adhesion via plas...	25	18	8.23	7.1e-05	down
+BP	GO:0008049	male courtship behavior	68	38	22.38	7.9e-05	down
+BP	GO:0007052	mitotic spindle organization	116	67	38.18	8.6e-05	down
+BP	GO:0040038	polar body extrusion after meiotic divis...	16	13	5.27	9.8e-05	down
+BP	GO:0007060	male meiosis chromosome segregation	13	12	4.28	0.00011	down
+MF	GO:0005272	sodium channel activity	41	30	13.19	1.9e-09	down
+MF	GO:0004984	olfactory receptor activity	23	20	7.4	8.0e-08	down
+MF	GO:0008017	microtubule binding	141	78	45.38	1.0e-07	down
+MF	GO:0045503	dynein light chain binding	23	19	7.4	8.7e-07	down
+MF	GO:0008569	minus-end-directed microtubule motor act...	15	14	4.83	1.3e-06	down
+MF	GO:0045505	dynein intermediate chain binding	28	20	9.01	2.3e-05	down
+MF	GO:0043015	gamma-tubulin binding	17	14	5.47	2.9e-05	down
+MF	GO:0051959	dynein light intermediate chain binding	19	15	6.11	3.7e-05	down
+MF	GO:0003682	chromatin binding	361	160	116.18	4.0e-05	down
+MF	GO:0061630	ubiquitin protein ligase activity	126	58	40.55	7.3e-05	down
+MF	GO:0033041	sweet taste receptor activity	15	12	4.83	0.00019	down
+MF	GO:0003677	DNA binding	832	352	267.76	0.00023	down
+MF	GO:0005515	protein binding	3544	1224	1140.56	0.00045	down
+MF	GO:0000981	DNA-binding transcription factor activit...	421	174	135.49	0.00051	down
+MF	GO:0005109	frizzled binding	17	12	5.47	0.00131	down
+MF	GO:0003887	DNA-directed DNA polymerase activity	17	12	5.47	0.00131	down
+MF	GO:0017056	structural constituent of nuclear pore	22	14	7.08	0.00237	down
+MF	GO:0061578	K63-linked deubiquitinase activity	10	8	3.22	0.00263	down
+MF	GO:0035925	mRNA 3'-UTR AU-rich region binding	5	5	1.61	0.00344	down
+MF	GO:0008310	single-stranded DNA 3'-5' DNA exonucleas...	5	5	1.61	0.00344	down
+MF	GO:0003690	double-stranded DNA binding	472	197	151.9	0.00374	down
+MF	GO:0043565	sequence-specific DNA binding	519	212	167.03	0.00408	down
+MF	GO:0050839	cell adhesion molecule binding	111	42	35.72	0.00416	down
+MF	GO:0042169	SH2 domain binding	23	14	7.4	0.00428	down
+MF	GO:0003777	microtubule motor activity	48	35	15.45	0.00505	down
+MF	GO:0000900	mRNA regulatory element binding translat...	19	12	6.11	0.00535	down
+MF	GO:1990380	K48-linked deubiquitinase activity	13	9	4.18	0.00677	down
+MF	GO:0005549	odorant binding	43	22	13.84	0.00737	down
+MF	GO:0035175	histone H3S10 kinase activity	4	4	1.29	0.01071	down
+MF	GO:0010997	anaphase-promoting complex binding	4	4	1.29	0.01071	down
+CC	GO:0036064	ciliary basal body	84	58	27.4	1.5e-11	down
+CC	GO:0005814	centriole	64	46	20.88	1.3e-10	down
+CC	GO:0005813	centrosome	298	153	97.22	2.8e-09	down
+CC	GO:0000228	nuclear chromosome	344	183	112.22	1.1e-08	down
+CC	GO:0005930	axoneme	83	67	27.08	4.0e-08	down
+CC	GO:0000794	condensed nuclear chromosome	64	42	20.88	1.3e-07	down
+CC	GO:0036157	outer dynein arm	16	15	5.22	5.5e-07	down
+CC	GO:0031514	motile cilium	88	55	28.71	1.0e-06	down
+CC	GO:0000785	chromatin	421	191	137.34	1.8e-06	down
+CC	GO:0005634	nucleus	3408	1202	1111.78	2.7e-06	down
+CC	GO:0036126	sperm flagellum	51	27	16.64	7.2e-06	down
+CC	GO:0072687	meiotic spindle	17	16	5.55	4.1e-05	down
+CC	GO:0036156	inner dynein arm	9	9	2.94	4.1e-05	down
+CC	GO:0005819	spindle	202	110	65.9	0.00021	down
+CC	GO:0097542	ciliary tip	29	19	9.46	0.00028	down
+CC	GO:0005700	polytene chromosome	180	76	58.72	0.00038	down
+CC	GO:0000796	condensin complex	7	7	2.28	0.00039	down
+CC	GO:0030992	intraciliary transport particle B	12	10	3.91	0.00044	down
+CC	GO:0016020	membrane	3225	979	1052.09	0.00087	down
+CC	GO:0000922	spindle pole	79	42	25.77	0.00117	down
+CC	GO:0005871	kinesin complex	28	17	9.13	0.00125	down
+CC	GO:0032391	photoreceptor connecting cilium	23	15	7.5	0.00134	down
+CC	GO:0044292	dendrite terminus	21	12	6.85	0.00136	down
+CC	GO:0034451	centriolar satellite	21	14	6.85	0.00142	down
+CC	GO:0005875	microtubule associated complex	126	78	41.1	0.00176	down
+CC	GO:0032590	dendrite membrane	31	18	10.11	0.00205	down
+CC	GO:0030424	axon	483	187	157.57	0.00213	down
+CC	GO:0000793	condensed chromosome	159	96	51.87	0.00288	down
+CC	GO:0036038	MKS complex	10	8	3.26	0.00290	down
+CC	GO:0099568	cytoplasmic region	354	172	115.48	0.00304	down

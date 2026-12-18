@@ -1,0 +1,181 @@
+ontology	GO.ID	Term	Annotated	Significant	Expected	weight01_fisher	direction
+BP	GO:0043043	peptide biosynthetic process	359	151	82.56	3.2e-20	up
+BP	GO:0043604	amide biosynthetic process	396	159	91.07	6.8e-20	up
+BP	GO:0002181	cytoplasmic translation	118	64	27.14	1.1e-19	up
+BP	GO:0006413	translational initiation	141	64	32.43	4.5e-16	up
+BP	GO:0006614	SRP-dependent cotranslational protein ta...	63	45	14.49	5.4e-16	up
+BP	GO:0070972	protein localization to endoplasmic reti...	87	53	20.01	1.1e-14	up
+BP	GO:0006120	mitochondrial electron transport, NADH t...	46	35	10.58	1.0e-13	up
+BP	GO:0046034	ATP metabolic process	188	74	43.24	3.3e-13	up
+BP	GO:0009167	purine ribonucleoside monophosphate meta...	173	73	39.79	2.1e-12	up
+BP	GO:0070125	mitochondrial translational elongation	66	39	15.18	2.6e-10	up
+BP	GO:0032981	mitochondrial respiratory chain complex ...	49	32	11.27	2.8e-10	up
+BP	GO:0070126	mitochondrial translational termination	69	40	15.87	3.4e-10	up
+BP	GO:0016310	phosphorylation	929	168	213.65	1.3e-09	up
+BP	GO:0000184	nuclear-transcribed mRNA catabolic proce...	82	43	18.86	5.3e-09	up
+BP	GO:0072657	protein localization to membrane	316	86	72.67	1.5e-06	up
+BP	GO:0006518	peptide metabolic process	424	177	97.51	2.3e-05	up
+BP	GO:0032543	mitochondrial translation	117	61	26.91	4.2e-05	up
+BP	GO:0045047	protein targeting to ER	72	51	16.56	0.00013	up
+BP	GO:0006886	intracellular protein transport	630	155	144.89	0.00019	up
+BP	GO:0006749	glutathione metabolic process	46	18	10.58	0.00033	up
+BP	GO:0000028	ribosomal small subunit assembly	19	12	4.37	0.00057	up
+BP	GO:0098869	cellular oxidant detoxification	43	20	9.89	0.00074	up
+BP	GO:0061355	Wnt protein secretion	16	7	3.68	0.00083	up
+BP	GO:0000288	nuclear-transcribed mRNA catabolic proce...	61	18	14.03	0.00104	up
+BP	GO:0006123	mitochondrial electron transport, cytoch...	14	9	3.22	0.00112	up
+BP	GO:0044743	protein transmembrane import into intrac...	29	14	6.67	0.00189	up
+BP	GO:0008535	respiratory chain complex IV assembly	26	15	5.98	0.00305	up
+BP	GO:0015833	peptide transport	866	206	199.16	0.00340	up
+BP	GO:0006457	protein folding	141	39	32.43	0.00431	up
+BP	GO:1990542	mitochondrial transmembrane transport	58	24	13.34	0.00474	up
+MF	GO:0003735	structural constituent of ribosome	157	110	34.06	< 1e-30	up
+MF	GO:0008137	NADH dehydrogenase (ubiquinone) activity	33	25	7.16	4.6e-11	up
+MF	GO:0050136	NADH dehydrogenase (quinone) (non-electr...	33	25	7.16	4.6e-11	up
+MF	GO:0004364	glutathione transferase activity	24	15	5.21	1.8e-05	up
+MF	GO:0003954	NADH dehydrogenase activity	41	32	8.89	0.00013	up
+MF	GO:0003899	DNA-directed RNA polymerase activity	25	14	5.42	0.00019	up
+MF	GO:0004129	cytochrome-c oxidase activity	18	11	3.9	0.00033	up
+MF	GO:0003723	RNA binding	634	154	137.54	0.00052	up
+MF	GO:0016675	oxidoreductase activity, acting on a hem...	19	11	4.12	0.00063	up
+MF	GO:0005507	copper ion binding	24	13	5.21	0.00113	up
+MF	GO:0020037	heme binding	21	11	4.56	0.00192	up
+MF	GO:0005549	odorant binding	6	5	1.3	0.00235	up
+MF	GO:0051537	2 iron, 2 sulfur cluster binding	11	7	2.39	0.00320	up
+MF	GO:0008121	quinol-cytochrome-c reductase activity	9	6	1.95	0.00470	up
+MF	GO:0016679	oxidoreductase activity, acting on diphe...	9	6	1.95	0.00470	up
+MF	GO:0015450	protein-transporting ATPase activity	12	7	2.6	0.00625	up
+MF	GO:0070181	small ribosomal subunit rRNA binding	7	5	1.52	0.00674	up
+MF	GO:0031492	nucleosomal DNA binding	7	5	1.52	0.00674	up
+MF	GO:0008173	RNA methyltransferase activity	41	12	8.89	0.00911	up
+MF	GO:0008379	thioredoxin peroxidase activity	5	4	1.08	0.00912	up
+MF	GO:0004090	carbonyl reductase (NADPH) activity	3	3	0.65	0.01019	up
+MF	GO:0018833	DDT-dehydrochlorinase activity	3	3	0.65	0.01019	up
+MF	GO:1990948	ubiquitin ligase inhibitor activity	3	3	0.65	0.01019	up
+MF	GO:0005484	SNAP receptor activity	25	11	5.42	0.01030	up
+MF	GO:0031386	protein tag activity	8	5	1.74	0.01479	up
+MF	GO:1904680	peptide transmembrane transporter activi...	14	7	3.04	0.01799	up
+MF	GO:0004791	thioredoxin-disulfide reductase (NADPH) ...	6	4	1.3	0.02266	up
+MF	GO:0008670	2,4-dienoyl-CoA reductase (NADPH) activi...	6	4	1.3	0.02266	up
+MF	GO:0000253	3-beta-hydroxysteroid 3-dehydrogenase (N...	6	4	1.3	0.02266	up
+MF	GO:0004303	estradiol 17-beta-dehydrogenase [NAD(P)+...	6	4	1.3	0.02266	up
+CC	GO:0098800	inner mitochondrial membrane protein com...	114	78	26.56	1.2e-20	up
+CC	GO:0045271	respiratory chain complex I	45	36	10.49	1.1e-15	up
+CC	GO:0022625	cytosolic large ribosomal subunit	55	37	12.82	4.2e-12	up
+CC	GO:0022627	cytosolic small ribosomal subunit	37	27	8.62	1.9e-10	up
+CC	GO:0005762	mitochondrial large ribosomal subunit	52	31	12.12	1.9e-08	up
+CC	GO:0005743	mitochondrial inner membrane	314	157	73.16	3.4e-08	up
+CC	GO:0005763	mitochondrial small ribosomal subunit	32	20	7.46	2.3e-06	up
+CC	GO:0098556	cytoplasmic side of rough endoplasmic re...	16	12	3.73	1.7e-05	up
+CC	GO:0005688	U6 snRNP	7	7	1.63	3.7e-05	up
+CC	GO:0005665	RNA polymerase II, core complex	14	10	3.26	0.00018	up
+CC	GO:0033177	proton-transporting two-sector ATPase co...	17	11	3.96	0.00024	up
+CC	GO:0045259	proton-transporting ATP synthase complex	18	11	4.19	0.00064	up
+CC	GO:1990726	Lsm1-7-Pat1 complex	5	5	1.17	0.00068	up
+CC	GO:0016272	prefoldin complex	5	5	1.17	0.00068	up
+CC	GO:0005744	TIM23 mitochondrial import inner membran...	13	10	3.03	0.00070	up
+CC	GO:0005683	U7 snRNP	7	6	1.63	0.00089	up
+CC	GO:0045277	respiratory chain complex IV	16	10	3.73	0.00090	up
+CC	GO:0005689	U12-type spliceosomal complex	19	11	4.43	0.00121	up
+CC	GO:0005758	mitochondrial intermembrane space	45	22	10.49	0.00135	up
+CC	GO:0046540	U4/U6 x U5 tri-snRNP complex	22	12	5.13	0.00147	up
+CC	GO:0005736	RNA polymerase I complex	12	8	2.8	0.00169	up
+CC	GO:0000811	GINS complex	4	4	0.93	0.00294	up
+CC	GO:0071986	Ragulator complex	4	4	0.93	0.00294	up
+CC	GO:0005655	nucleolar ribonuclease P complex	6	5	1.4	0.00330	up
+CC	GO:0000786	nucleosome	13	9	3.03	0.00490	up
+CC	GO:0034709	methylosome	11	7	2.56	0.00493	up
+CC	GO:0005686	U2 snRNP	22	11	5.13	0.00561	up
+CC	GO:0005739	mitochondrion	903	318	210.4	0.00562	up
+CC	GO:0072546	EMC complex	9	6	2.1	0.00687	up
+CC	GO:0031201	SNARE complex	27	13	6.29	0.00846	up
+BP	GO:0045945	positive regulation of transcription by ...	15	4	0.08	8.6e-07	down
+BP	GO:0042796	snRNA transcription by RNA polymerase II...	12	3	0.06	2.9e-05	down
+BP	GO:1902166	negative regulation of intrinsic apoptot...	15	3	0.08	6.0e-05	down
+BP	GO:0045944	positive regulation of transcription by ...	500	12	2.66	0.00026	down
+BP	GO:0032968	positive regulation of transcription elo...	27	3	0.14	0.00037	down
+BP	GO:2000179	positive regulation of neural precursor ...	27	3	0.14	0.00037	down
+BP	GO:0048699	generation of neurons	1037	14	5.51	0.00048	down
+BP	GO:0010628	positive regulation of gene expression	965	14	5.13	0.00066	down
+BP	GO:0050872	white fat cell differentiation	9	2	0.05	0.00096	down
+BP	GO:0010717	regulation of epithelial to mesenchymal ...	39	3	0.21	0.00110	down
+BP	GO:0043697	cell dedifferentiation	11	2	0.06	0.00146	down
+BP	GO:0010923	negative regulation of phosphatase activ...	50	3	0.27	0.00226	down
+BP	GO:0036445	neuronal stem cell division	53	3	0.28	0.00267	down
+BP	GO:0045600	positive regulation of fat cell differen...	18	2	0.1	0.00397	down
+BP	GO:0042332	gravitaxis	19	2	0.1	0.00443	down
+BP	GO:0042795	snRNA transcription by RNA polymerase II	66	3	0.35	0.00498	down
+BP	GO:1990179	protein localization to actomyosin contr...	1	1	0.01	0.00532	down
+BP	GO:2000497	positive regulation of cell proliferatio...	1	1	0.01	0.00532	down
+BP	GO:0019858	cytosine metabolic process	1	1	0.01	0.00532	down
+BP	GO:0021902	commitment of neuronal cell to specific ...	1	1	0.01	0.00532	down
+BP	GO:0009785	blue light signaling pathway	1	1	0.01	0.00532	down
+BP	GO:0033274	response to vitamin B2	1	1	0.01	0.00532	down
+BP	GO:0021579	medulla oblongata morphogenesis	1	1	0.01	0.00532	down
+BP	GO:0070563	negative regulation of vitamin D recepto...	1	1	0.01	0.00532	down
+BP	GO:0050980	detection of light stimulus involved in ...	1	1	0.01	0.00532	down
+BP	GO:0035921	desmosome disassembly	1	1	0.01	0.00532	down
+BP	GO:0007384	specification of segmental identity, tho...	1	1	0.01	0.00532	down
+BP	GO:0009588	UV-A, blue light phototransduction	1	1	0.01	0.00532	down
+BP	GO:1902843	positive regulation of netrin-activated ...	1	1	0.01	0.00532	down
+BP	GO:0044727	epigenetic programing of male pronucleus	1	1	0.01	0.00532	down
+MF	GO:0005328	neurotransmitter:sodium symporter activi...	5	2	0.03	0.00029	down
+MF	GO:0001227	DNA-binding transcription repressor acti...	70	4	0.39	0.00053	down
+MF	GO:0001067	transcription regulatory region nucleic ...	352	9	1.94	0.00206	down
+MF	GO:0000977	RNA polymerase II transcription regulato...	220	6	1.21	0.00399	down
+MF	GO:0009882	blue light photoreceptor activity	1	1	0.01	0.00552	down
+MF	GO:0003677	DNA binding	699	12	3.86	0.00570	down
+MF	GO:0005314	high-affinity L-glutamate transmembrane ...	2	1	0.01	0.01101	down
+MF	GO:0070579	DNA 5-methylcytosine dioxygenase activit...	2	1	0.01	0.01101	down
+MF	GO:0035516	broad specificity oxidative DNA demethyl...	2	1	0.01	0.01101	down
+MF	GO:0017153	sodium:dicarboxylate symporter activity	3	1	0.02	0.01647	down
+MF	GO:0001228	DNA-binding transcription activator acti...	109	3	0.6	0.02144	down
+MF	GO:0070976	TIR domain binding	4	1	0.02	0.02190	down
+MF	GO:0008020	G protein-coupled photoreceptor activity	4	1	0.02	0.02190	down
+MF	GO:0098632	cell-cell adhesion mediator activity	4	1	0.02	0.02190	down
+MF	GO:0019902	phosphatase binding	111	3	0.61	0.02249	down
+MF	GO:0072582	17-beta-hydroxysteroid dehydrogenase (NA...	5	1	0.03	0.02730	down
+MF	GO:1901363	heterocyclic compound binding	1595	13	8.8	0.02733	down
+MF	GO:0000253	3-beta-hydroxysteroid 3-dehydrogenase (N...	6	1	0.03	0.03267	down
+MF	GO:0004303	estradiol 17-beta-dehydrogenase [NAD(P)+...	6	1	0.03	0.03267	down
+MF	GO:0071837	HMG box domain binding	7	1	0.04	0.03802	down
+MF	GO:0017080	sodium channel regulator activity	8	1	0.04	0.04333	down
+MF	GO:0050733	RS domain binding	9	1	0.05	0.04862	down
+MF	GO:0000978	RNA polymerase II cis-regulatory region ...	156	3	0.86	0.05337	down
+MF	GO:0015171	amino acid transmembrane transporter act...	30	2	0.17	0.06237	down
+MF	GO:0070006	metalloaminopeptidase activity	12	1	0.07	0.06431	down
+MF	GO:0008198	ferrous iron binding	15	1	0.08	0.07976	down
+MF	GO:0050750	low-density lipoprotein particle recepto...	15	1	0.08	0.07976	down
+MF	GO:0071949	FAD binding	15	1	0.08	0.07976	down
+MF	GO:0000981	DNA-binding transcription factor activit...	290	9	1.6	0.09392	down
+MF	GO:0019955	cytokine binding	23	1	0.13	0.11975	down
+CC	GO:0035363	histone locus body	17	3	0.08	6.4e-05	down
+CC	GO:0008023	transcription elongation factor complex	48	3	0.23	0.0015	down
+CC	GO:0000346	transcription export complex	13	2	0.06	0.0017	down
+CC	GO:0015030	Cajal body	52	3	0.25	0.0019	down
+CC	GO:0016607	nuclear speck	214	5	1.02	0.0031	down
+CC	GO:0110071	cellularization cleavage furrow invagina...	1	1	0	0.0048	down
+CC	GO:0036488	CHOP-C/EBP complex	1	1	0	0.0048	down
+CC	GO:0036375	Kibra-Ex-Mer complex	3	1	0.01	0.0143	down
+CC	GO:0001939	female pronucleus	4	1	0.02	0.0190	down
+CC	GO:0035189	Rb-E2F complex	4	1	0.02	0.0190	down
+CC	GO:0032154	cleavage furrow	50	2	0.24	0.0235	down
+CC	GO:0001940	male pronucleus	5	1	0.02	0.0237	down
+CC	GO:0005641	nuclear envelope lumen	7	1	0.03	0.0330	down
+CC	GO:0034451	centriolar satellite	11	1	0.05	0.0514	down
+CC	GO:0005796	Golgi lumen	11	1	0.05	0.0514	down
+CC	GO:0098592	cytoplasmic side of apical plasma membra...	12	1	0.06	0.0560	down
+CC	GO:0016459	myosin complex	13	1	0.06	0.0605	down
+CC	GO:0005915	zonula adherens	14	1	0.07	0.0650	down
+CC	GO:0005730	nucleolus	556	6	2.66	0.0668	down
+CC	GO:0005604	basement membrane	18	1	0.09	0.0828	down
+CC	GO:0016327	apicolateral plasma membrane	19	1	0.09	0.0872	down
+CC	GO:0043202	lysosomal lumen	26	1	0.12	0.1174	down
+CC	GO:0000785	chromatin	400	4	1.91	0.1203	down
+CC	GO:0009897	external side of plasma membrane	30	1	0.14	0.1343	down
+CC	GO:0044295	axonal growth cone	34	1	0.16	0.1508	down
+CC	GO:0030175	filopodium	50	1	0.24	0.2140	down
+CC	GO:0005886	plasma membrane	1237	9	5.92	0.2202	down
+CC	GO:0016363	nuclear matrix	60	1	0.29	0.2511	down
+CC	GO:0001650	fibrillar center	79	1	0.38	0.3170	down
+CC	GO:0005856	cytoskeleton	711	4	3.4	0.3400	down

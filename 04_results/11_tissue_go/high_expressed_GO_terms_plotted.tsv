@@ -1,0 +1,51 @@
+tissue	GO.ID	term	Annotated	Significant	p_value
+Testes	GO:0044703	multi-organism reproductive process	1267	700	1.4e-28
+Testes	GO:0002181	cytoplasmic translation	116	101	4.2e-24
+Testes	GO:0006614	SRP-dependent cotranslational protein targeting to membrane	63	58	1.9e-19
+Testes	GO:0000184	nuclear-transcribed mRNA catabolic process, nonsense-mediated decay	83	74	3.7e-19
+Testes	GO:0006413	translational initiation	142	109	1.8e-18
+Testes	GO:0015833	peptide transport	951	534	8.7e-14
+Testes	GO:0070972	protein localization to endoplasmic reticulum	87	70	1.7e-12
+Testes	GO:0072657	protein localization to membrane	341	206	9.4e-12
+Testes	GO:0043161	proteasome-mediated ubiquitin-dependent protein catabolic process	290	182	1.7e-11
+Testes	GO:0007283	spermatogenesis	423	278	1.1e-10
+Accessory_Gland	GO:0002181	cytoplasmic translation	116	95	1e-30
+Accessory_Gland	GO:0016310	phosphorylation	979	338	1.2e-29
+Accessory_Gland	GO:0006614	SRP-dependent cotranslational protein targeting to membrane	63	56	3.2000000000000003e-28
+Accessory_Gland	GO:0009167	purine ribonucleoside monophosphate metabolic process	180	129	4.5e-27
+Accessory_Gland	GO:0046034	ATP metabolic process	189	134	2.9e-26
+Accessory_Gland	GO:0006413	translational initiation	141	93	2.1e-24
+Accessory_Gland	GO:0070972	protein localization to endoplasmic reticulum	87	69	9.3e-24
+Accessory_Gland	GO:0000184	nuclear-transcribed mRNA catabolic process, nonsense-mediated decay	82	61	3.1e-19
+Accessory_Gland	GO:0043043	peptide biosynthetic process	365	176	1.1e-18
+Accessory_Gland	GO:0043604	amide biosynthetic process	404	201	2.6e-18
+Abdomen	GO:0002181	cytoplasmic translation	117	93	1e-30
+Abdomen	GO:0006614	SRP-dependent cotranslational protein targeting to membrane	63	56	1.3999999999999996e-29
+Abdomen	GO:0006413	translational initiation	142	91	4.6e-27
+Abdomen	GO:0070972	protein localization to endoplasmic reticulum	87	70	2.1e-26
+Abdomen	GO:0009167	purine ribonucleoside monophosphate metabolic process	183	128	1.0000000000000001e-24
+Abdomen	GO:0046034	ATP metabolic process	194	128	1.2e-23
+Abdomen	GO:0016310	phosphorylation	1021	307	2.1e-22
+Abdomen	GO:0000184	nuclear-transcribed mRNA catabolic process, nonsense-mediated decay	82	59	9.1e-19
+Abdomen	GO:0006120	mitochondrial electron transport, NADH to ubiquinone	45	39	1.5e-17
+Abdomen	GO:0043312	neutrophil degranulation	213	109	7.1e-16
+Distal_Ovary	GO:0002181	cytoplasmic translation	118	96	1e-30
+Distal_Ovary	GO:0006413	translational initiation	142	94	1e-30
+Distal_Ovary	GO:0000184	nuclear-transcribed mRNA catabolic process, nonsense-mediated decay	82	62	1e-30
+Distal_Ovary	GO:0006614	SRP-dependent cotranslational protein targeting to membrane	63	55	1e-30
+Distal_Ovary	GO:0043043	peptide biosynthetic process	359	146	2.9e-30
+Distal_Ovary	GO:0043604	amide biosynthetic process	400	154	2.0000000000000002e-29
+Distal_Ovary	GO:0070972	protein localization to endoplasmic reticulum	87	60	1.8000000000000002e-28
+Distal_Ovary	GO:0044703	multi-organism reproductive process	1167	304	8e-18
+Distal_Ovary	GO:0072657	protein localization to membrane	320	104	2.5e-13
+Distal_Ovary	GO:0015833	peptide transport	874	233	5.7e-13
+Proximal_Ovary	GO:0002181	cytoplasmic translation	118	98	1e-30
+Proximal_Ovary	GO:0006614	SRP-dependent cotranslational protein targeting to membrane	63	56	7.3e-30
+Proximal_Ovary	GO:0006413	translational initiation	142	99	1.6e-27
+Proximal_Ovary	GO:0044703	multi-organism reproductive process	1155	431	6.1999999999999986e-24
+Proximal_Ovary	GO:0000184	nuclear-transcribed mRNA catabolic process, nonsense-mediated decay	82	64	6.899999999999999e-24
+Proximal_Ovary	GO:0070972	protein localization to endoplasmic reticulum	87	65	2.1e-22
+Proximal_Ovary	GO:0072657	protein localization to membrane	321	134	5.2e-14
+Proximal_Ovary	GO:0043043	peptide biosynthetic process	361	153	6.8e-14
+Proximal_Ovary	GO:0043604	amide biosynthetic process	402	160	5.6e-13
+Proximal_Ovary	GO:0015833	peptide transport	872	316	1.6e-12

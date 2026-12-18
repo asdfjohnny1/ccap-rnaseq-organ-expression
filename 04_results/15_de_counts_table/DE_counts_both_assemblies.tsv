@@ -1,0 +1,35 @@
+Q	contrast	assembly	n_tested	n_up	n_down	n_DE	pct_DE
+Q1	Unfert vs fert	short	7734	2044	51	2095	27.09
+Q1	Early vs unfert	short	10194	1441	1621	3062	30.04
+Q1	Late vs unfert	short	10194	3731	2098	5829	57.18
+Q1	Late vs early	short	10194	4004	1818	5822	57.11
+Q2	Germline: ovary vs testes	short	11505	3321	4612	7933	68.95
+Q2	Ovary: distal vs proximal	short	9463	975	826	1801	19.03
+Q2	Soma (virgin): F vs M	short	10232	717	622	1339	13.09
+Q2	Soma (mated): F vs M	short	10370	819	644	1463	14.11
+Q3	Abdomen: mated vs virgin	short	10190	1	0	1	0.01
+Q3	Proximal OV: mated vs virgin	short	9009	8	4	12	0.13
+Q3	Distal OV: mated vs virgin	short	9100	2	17	19	0.21
+Q3	Virgin: ovary vs abdomen	short	10501	3253	3830	7083	67.45
+Q3	Mated: ovary vs abdomen	short	10551	3152	3873	7025	66.58
+Q4	AG vs testes	short	11608	3724	4348	8072	69.54
+Q4	Distal oocyte vs testes	short	11408	3453	4662	8115	71.13
+Q4	Proximal oocyte vs testes	short	11413	3272	4721	7993	70.03
+Q4	Abdomen vs AG	short	10897	2407	1357	3764	34.54
+Q1	Unfert vs fert	long	8454	1908	46	1954	23.11
+Q1	Early vs unfert	long	11553	500	1528	2028	17.55
+Q1	Late vs unfert	long	11553	3464	2299	5763	49.88
+Q1	Late vs early	long	11553	4562	2167	6729	58.24
+Q2	Germline: ovary vs testes	long	12327	3779	4574	8353	67.76
+Q2	Ovary: distal vs proximal	long	10326	1034	842	1876	18.17
+Q2	Soma (virgin): F vs M	long	10802	770	614	1384	12.81
+Q2	Soma (mated): F vs M	long	10957	818	651	1469	13.41
+Q3	Abdomen: mated vs virgin	long	10778	0	0	0	0
+Q3	Proximal OV: mated vs virgin	long	9834	4	5	9	0.09
+Q3	Distal OV: mated vs virgin	long	9905	2	11	13	0.13
+Q3	Virgin: ovary vs abdomen	long	11484	3596	4064	7660	66.7
+Q3	Mated: ovary vs abdomen	long	11530	3437	4188	7625	66.13
+Q4	AG vs testes	long	12338	3924	4540	8464	68.6
+Q4	Distal oocyte vs testes	long	12179	3539	4807	8346	68.53
+Q4	Proximal oocyte vs testes	long	12171	3501	4800	8301	68.2
+Q4	Abdomen vs AG	long	11660	2635	1539	4174	35.8

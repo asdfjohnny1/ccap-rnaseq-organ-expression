@@ -1,0 +1,31 @@
+GO.ID	Term	Annotated	Significant	Expected	weight01_fisher
+GO:0007305	vitelline membrane formation involved in...	8	5	0.1	1.6e-08
+GO:0090122	cholesterol ester hydrolysis involved in...	12	4	0.15	1.1e-05
+GO:0090320	regulation of chylomicron remnant cleara...	12	4	0.15	1.1e-05
+GO:0034378	chylomicron assembly	13	4	0.16	1.6e-05
+GO:0019626	short-chain fatty acid catabolic process	15	4	0.19	2.9e-05
+GO:0051791	medium-chain fatty acid metabolic proces...	17	4	0.21	5.0e-05
+GO:0034379	very-low-density lipoprotein particle as...	18	4	0.23	6.3e-05
+GO:0006693	prostaglandin metabolic process	26	5	0.33	7.6e-05
+GO:0006695	cholesterol biosynthetic process	49	5	0.62	9.5e-05
+GO:1901568	fatty acid derivative metabolic process	75	5	0.95	0.00043
+GO:0046464	acylglycerol catabolic process	32	4	0.4	0.00065
+GO:0043062	extracellular structure organization	171	12	2.16	0.00069
+GO:0002066	columnar/cuboidal epithelial cell develo...	307	11	3.87	0.00156
+GO:0035288	anterior head segmentation	6	2	0.08	0.00228
+GO:0007306	egg chorion assembly	67	4	0.84	0.00248
+GO:0009957	epidermal cell fate specification	7	2	0.09	0.00317
+GO:0007362	terminal region determination	24	3	0.3	0.00324
+GO:0032501	multicellular organismal process	4103	55	51.74	0.00335
+GO:0006805	xenobiotic metabolic process	66	6	0.83	0.00349
+GO:0009617	response to bacterium	344	8	4.34	0.00395
+GO:0035289	posterior head segmentation	8	2	0.1	0.00419
+GO:0090207	regulation of triglyceride metabolic pro...	56	4	0.71	0.00527
+GO:0007548	sex differentiation	310	8	3.91	0.00763
+GO:0090266	regulation of mitotic cell cycle spindle...	11	2	0.14	0.00803
+GO:0030855	epithelial cell differentiation	586	19	7.39	0.00832
+GO:0044703	multi-organism reproductive process	1207	26	15.22	0.00993
+GO:0051552	flavone metabolic process	13	2	0.16	0.01121
+GO:0046226	coumarin catabolic process	13	2	0.16	0.01121
+GO:0070980	biphenyl catabolic process	13	2	0.16	0.01121
+GO:0006789	bilirubin conjugation	13	2	0.16	0.01121

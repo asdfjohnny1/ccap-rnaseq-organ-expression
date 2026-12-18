@@ -1,0 +1,18 @@
+Q	contrast	n_tested	n_up	n_down	n_DE	pct_DE
+Q1	Unfert vs fert	7734	2044	51	2095	27.09
+Q1	Early vs unfert	10194	1441	1621	3062	30.04
+Q1	Late vs unfert	10194	3731	2098	5829	57.18
+Q1	Late vs early	10194	4004	1818	5822	57.11
+Q2	Germline: ovary vs testes	11505	3321	4612	7933	68.95
+Q2	Ovary: distal vs proximal	9463	975	826	1801	19.03
+Q2	Soma (virgin): F vs M	10232	717	622	1339	13.09
+Q2	Soma (mated): F vs M	10370	819	644	1463	14.11
+Q3	Abdomen: mated vs virgin	10190	1	0	1	0.01
+Q3	Proximal OV: mated vs virgin	9009	8	4	12	0.13
+Q3	Distal OV: mated vs virgin	9100	2	17	19	0.21
+Q3	Virgin: ovary vs abdomen	10501	3253	3830	7083	67.45
+Q3	Mated: ovary vs abdomen	10551	3152	3873	7025	66.58
+Q4	AG vs testes	11608	3724	4348	8072	69.54
+Q4	Distal oocyte vs testes	11408	3453	4662	8115	71.13
+Q4	Proximal oocyte vs testes	11413	3272	4721	7993	70.03
+Q4	Abdomen vs AG	10897	2407	1357	3764	34.54

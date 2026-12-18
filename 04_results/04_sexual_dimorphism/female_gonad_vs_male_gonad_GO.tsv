@@ -1,0 +1,181 @@
+ontology	GO.ID	Term	Annotated	Significant	Expected	weight01_fisher	direction
+BP	GO:0002181	cytoplasmic translation	118	97	38.69	< 1e-30	up
+BP	GO:0006614	SRP-dependent cotranslational protein ta...	63	56	20.66	1.0e-23	up
+BP	GO:0043043	peptide biosynthetic process	381	205	124.92	2.2e-23	up
+BP	GO:0043604	amide biosynthetic process	413	226	135.41	5.7e-22	up
+BP	GO:0000184	nuclear-transcribed mRNA catabolic proce...	83	64	27.21	1.1e-16	up
+BP	GO:0006413	translational initiation	142	93	46.56	3.6e-16	up
+BP	GO:0070972	protein localization to endoplasmic reti...	87	65	28.53	1.7e-15	up
+BP	GO:0072657	protein localization to membrane	354	145	116.07	5.2e-12	up
+BP	GO:0007304	chorion-containing eggshell formation	91	58	29.84	1.3e-08	up
+BP	GO:0048477	oogenesis	678	312	222.3	2.6e-07	up
+BP	GO:0002066	columnar/cuboidal epithelial cell develo...	326	145	106.89	4.3e-07	up
+BP	GO:0000028	ribosomal small subunit assembly	19	17	6.23	1.3e-06	up
+BP	GO:0017148	negative regulation of translation	109	59	35.74	4.6e-06	up
+BP	GO:0044703	multi-organism reproductive process	1366	501	447.88	1.8e-05	up
+BP	GO:0009792	embryo development ending in birth or eg...	735	284	240.99	2.5e-05	up
+BP	GO:0034249	negative regulation of amide metabolic p...	120	61	39.35	2.9e-05	up
+BP	GO:0006886	intracellular protein transport	676	261	221.64	3.3e-05	up
+BP	GO:0051445	regulation of meiotic cell cycle	65	36	21.31	3.8e-05	up
+BP	GO:0007000	nucleolus organization	19	13	6.23	4.3e-05	up
+BP	GO:0015833	peptide transport	982	369	321.98	4.7e-05	up
+BP	GO:0016579	protein deubiquitination	146	68	47.87	9.0e-05	up
+BP	GO:0007052	mitotic spindle organization	115	50	37.71	9.0e-05	up
+BP	GO:0022402	cell cycle process	1034	419	339.02	0.00012	up
+BP	GO:0046843	dorsal appendage formation	45	27	14.75	0.00016	up
+BP	GO:0031571	mitotic G1 DNA damage checkpoint signali...	31	20	10.16	0.00028	up
+BP	GO:0000082	G1/S transition of mitotic cell cycle	168	84	55.08	0.00030	up
+BP	GO:0030330	DNA damage response, signal transduction...	64	31	20.98	0.00036	up
+BP	GO:0033962	P-body assembly	22	17	7.21	0.00046	up
+BP	GO:0015949	nucleobase-containing small molecule int...	12	10	3.93	0.00046	up
+BP	GO:0034250	positive regulation of amide metabolic p...	160	70	52.46	0.00049	up
+MF	GO:0003735	structural constituent of ribosome	157	113	51.93	7.4e-24	up
+MF	GO:1901363	heterocyclic compound binding	1828	740	604.6	6.7e-15	up
+MF	GO:0003723	RNA binding	659	327	217.96	7.0e-08	up
+MF	GO:0003729	mRNA binding	251	131	83.02	1.3e-06	up
+MF	GO:0003730	mRNA 3'-UTR binding	60	32	19.84	0.00020	up
+MF	GO:0003682	chromatin binding	364	150	120.39	0.00085	up
+MF	GO:0070180	large ribosomal subunit rRNA binding	6	6	1.98	0.00130	up
+MF	GO:0036402	proteasome-activating activity	6	6	1.98	0.00130	up
+MF	GO:0003677	DNA binding	840	309	277.82	0.00192	up
+MF	GO:0008135	translation factor activity, RNA binding	70	35	23.15	0.00237	up
+MF	GO:0032794	GTPase activating protein binding	22	14	7.28	0.00317	up
+MF	GO:0005536	D-glucose binding	10	8	3.31	0.00320	up
+MF	GO:0030215	semaphorin receptor binding	10	8	3.31	0.00320	up
+MF	GO:0003688	DNA replication origin binding	12	9	3.97	0.00360	up
+MF	GO:0004337	(2E,6E)-farnesyl diphosphate synthase ac...	5	5	1.65	0.00395	up
+MF	GO:0004161	dimethylallyltranstransferase activity	5	5	1.65	0.00395	up
+MF	GO:0042393	histone binding	116	52	38.37	0.00516	up
+MF	GO:0070181	small ribosomal subunit rRNA binding	7	6	2.32	0.00654	up
+MF	GO:0031492	nucleosomal DNA binding	7	6	2.32	0.00654	up
+MF	GO:0017134	fibroblast growth factor binding	7	6	2.32	0.00654	up
+MF	GO:0042802	identical protein binding	947	338	313.21	0.00675	up
+MF	GO:0001222	transcription corepressor binding	9	7	2.98	0.00785	up
+MF	GO:0003746	translation elongation factor activity	15	10	4.96	0.00794	up
+MF	GO:0035198	miRNA binding	15	10	4.96	0.00794	up
+MF	GO:0000062	fatty-acyl-CoA binding	16	10	5.29	0.00831	up
+MF	GO:1901981	phosphatidylinositol phosphate binding	88	32	29.11	0.01194	up
+MF	GO:0044548	S100 protein binding	4	4	1.32	0.01194	up
+MF	GO:0005459	UDP-galactose transmembrane transporter ...	4	4	1.32	0.01194	up
+MF	GO:0004745	all-trans-retinol dehydrogenase (NAD+) a...	4	4	1.32	0.01194	up
+MF	GO:0016936	galactoside binding	4	4	1.32	0.01194	up
+CC	GO:0022625	cytosolic large ribosomal subunit	55	51	18.34	2.4e-20	up
+CC	GO:0022627	cytosolic small ribosomal subunit	37	33	12.33	2.2e-12	up
+CC	GO:0005654	nucleoplasm	1884	736	628.08	1.9e-10	up
+CC	GO:0098556	cytoplasmic side of rough endoplasmic re...	16	16	5.33	2.3e-08	up
+CC	GO:0005730	nucleolus	581	253	193.69	1.7e-06	up
+CC	GO:0042600	egg chorion	17	15	5.67	1.2e-05	up
+CC	GO:0005829	cytosol	2510	956	836.78	1.2e-05	up
+CC	GO:0017101	aminoacyl-tRNA synthetase multienzyme co...	12	11	4	4.6e-05	up
+CC	GO:1990904	ribonucleoprotein complex	673	337	224.36	0.00016	up
+CC	GO:0005739	mitochondrion	1016	380	338.71	0.00017	up
+CC	GO:0000932	P-body	54	31	18	0.00023	up
+CC	GO:0019773	proteasome core complex, alpha-subunit c...	7	7	2.33	0.00046	up
+CC	GO:0031595	nuclear proteasome complex	7	7	2.33	0.00046	up
+CC	GO:1904813	ficolin-1-rich granule lumen	87	44	29	0.00062	up
+CC	GO:0032040	small-subunit processome	32	20	10.67	0.00067	up
+CC	GO:0005701	polytene chromosome chromocenter	13	11	4.33	0.00136	up
+CC	GO:0008540	proteasome regulatory particle, base sub...	11	9	3.67	0.00136	up
+CC	GO:0005704	polytene chromosome band	11	9	3.67	0.00136	up
+CC	GO:0031597	cytosolic proteasome complex	11	9	3.67	0.00136	up
+CC	GO:0005703	polytene chromosome puff	38	22	12.67	0.00158	up
+CC	GO:0005634	nucleus	3407	1297	1135.82	0.00218	up
+CC	GO:0043186	P granule	61	32	20.34	0.00256	up
+CC	GO:0045121	membrane raft	131	49	43.67	0.00302	up
+CC	GO:0008541	proteasome regulatory particle, lid subc...	10	8	3.33	0.00339	up
+CC	GO:0034715	pICln-Sm protein complex	5	5	1.67	0.00411	up
+CC	GO:0000791	euchromatin	39	21	13	0.00647	up
+CC	GO:0005664	nuclear origin of replication recognitio...	7	6	2.33	0.00684	up
+CC	GO:0042555	MCM complex	7	6	2.33	0.00684	up
+CC	GO:0034709	methylosome	11	8	3.67	0.00879	up
+CC	GO:0000785	chromatin	422	178	140.69	0.00950	up
+BP	GO:0007218	neuropeptide signaling pathway	50	39	16.32	5.2e-11	down
+BP	GO:0003341	cilium movement	118	88	38.51	3.4e-10	down
+BP	GO:0007606	sensory perception of chemical stimulus	158	105	51.56	6.4e-10	down
+BP	GO:0050911	detection of chemical stimulus involved ...	36	29	11.75	4.3e-09	down
+BP	GO:0007618	mating	143	80	46.67	6.0e-09	down
+BP	GO:0035725	sodium ion transmembrane transport	101	58	32.96	1.0e-08	down
+BP	GO:0036159	inner dynein arm assembly	14	14	4.57	1.5e-07	down
+BP	GO:1905515	non-motile cilium assembly	53	35	17.3	2.4e-07	down
+BP	GO:0034220	monoatomic ion transmembrane transport	675	324	220.29	4.7e-07	down
+BP	GO:0030317	flagellated sperm motility	67	44	21.87	1.3e-06	down
+BP	GO:0008049	male courtship behavior	66	42	21.54	1.3e-06	down
+BP	GO:0097164	ammonium ion metabolic process	115	63	37.53	2.2e-06	down
+BP	GO:0036158	outer dynein arm assembly	17	15	5.55	3.2e-06	down
+BP	GO:0071219	cellular response to molecule of bacteri...	75	25	24.48	4.5e-06	down
+BP	GO:0008045	motor neuron axon guidance	97	53	31.66	6.5e-06	down
+BP	GO:0060402	calcium ion transport into cytosol	70	39	22.84	1.0e-05	down
+BP	GO:0006508	proteolysis	924	282	301.55	2.0e-05	down
+BP	GO:0007187	G protein-coupled receptor signaling pat...	63	38	20.56	2.1e-05	down
+BP	GO:0019233	sensory perception of pain	92	55	30.02	3.2e-05	down
+BP	GO:0035082	axoneme assembly	66	54	21.54	3.3e-05	down
+BP	GO:0086010	membrane depolarization during action po...	17	14	5.55	4.1e-05	down
+BP	GO:0019228	neuronal action potential	22	18	7.18	6.3e-05	down
+BP	GO:0006820	monoatomic anion transport	357	167	116.51	7.9e-05	down
+BP	GO:0035235	ionotropic glutamate receptor signaling ...	20	14	6.53	8.9e-05	down
+BP	GO:0044458	motile cilium assembly	43	29	14.03	0.00012	down
+BP	GO:0050893	sensory processing	8	8	2.61	0.00013	down
+BP	GO:0006937	regulation of muscle contraction	94	51	30.68	0.00013	down
+BP	GO:0042048	olfactory behavior	89	42	29.05	0.00013	down
+BP	GO:0070588	calcium ion transmembrane transport	160	81	52.22	0.00014	down
+BP	GO:0051930	regulation of sensory perception of pain	18	13	5.87	0.00017	down
+MF	GO:0022839	monoatomic ion-gated channel activity	125	89	40.5	8.5e-20	down
+MF	GO:0005549	odorant binding	41	36	13.28	1.7e-12	down
+MF	GO:0004252	serine-type endopeptidase activity	99	62	32.08	5.1e-10	down
+MF	GO:0008188	neuropeptide receptor activity	39	34	12.64	7.2e-09	down
+MF	GO:0008010	structural constituent of chitin-based l...	40	29	12.96	2.2e-07	down
+MF	GO:0005272	sodium channel activity	40	33	12.96	2.4e-06	down
+MF	GO:0022848	acetylcholine-gated monoatomic cation-se...	11	11	3.56	4.1e-06	down
+MF	GO:0004984	olfactory receptor activity	28	21	9.07	4.5e-06	down
+MF	GO:0099528	G protein-coupled neurotransmitter recep...	19	16	6.16	8.0e-06	down
+MF	GO:0045503	dynein light chain binding	23	18	7.45	8.1e-06	down
+MF	GO:0008569	minus-end-directed microtubule motor act...	15	13	4.86	2.2e-05	down
+MF	GO:0005201	extracellular matrix structural constitu...	32	22	10.37	2.6e-05	down
+MF	GO:0008509	monoatomic anion transmembrane transport...	201	100	65.12	3.0e-05	down
+MF	GO:0015026	coreceptor activity	21	16	6.8	4.8e-05	down
+MF	GO:0015276	ligand-gated monoatomic ion channel acti...	92	67	29.81	8.5e-05	down
+MF	GO:0005245	voltage-gated calcium channel activity	18	17	5.83	9.6e-05	down
+MF	GO:0017080	sodium channel regulator activity	11	9	3.56	0.00012	down
+MF	GO:0070405	ammonium ion binding	26	18	8.42	0.00013	down
+MF	GO:0015318	inorganic molecular entity transmembrane...	506	250	163.94	0.00015	down
+MF	GO:0022890	inorganic cation transmembrane transport...	359	177	116.31	0.00020	down
+MF	GO:0042834	peptidoglycan binding	17	13	5.51	0.00024	down
+MF	GO:0051959	dynein light intermediate chain binding	19	14	6.16	0.00027	down
+MF	GO:0042923	neuropeptide binding	10	10	3.24	0.00037	down
+MF	GO:0008061	chitin binding	34	21	11.02	0.00040	down
+MF	GO:0043394	proteoglycan binding	29	16	9.4	0.00077	down
+MF	GO:0008670	2,4-dienoyl-CoA reductase (NADPH) activi...	9	8	2.92	0.00077	down
+MF	GO:0045505	dynein intermediate chain binding	27	17	8.75	0.00105	down
+MF	GO:0019825	oxygen binding	11	9	3.56	0.00108	down
+MF	GO:0008261	allatostatin receptor activity	6	6	1.94	0.00115	down
+MF	GO:0005275	amine transmembrane transporter activity	6	6	1.94	0.00115	down
+CC	GO:0005886	plasma membrane	1809	751	571.3	1.5e-15	down
+CC	GO:0016020	membrane	3193	1133	1008.38	4.4e-14	down
+CC	GO:0005615	extracellular space	468	223	147.8	1.1e-13	down
+CC	GO:0036064	ciliary basal body	83	57	26.21	7.5e-12	down
+CC	GO:0031012	extracellular matrix	147	84	46.42	1.0e-09	down
+CC	GO:0031514	motile cilium	88	60	27.79	1.0e-08	down
+CC	GO:0005576	extracellular region	914	415	288.65	5.4e-08	down
+CC	GO:0036157	outer dynein arm	16	15	5.05	3.4e-07	down
+CC	GO:0032590	dendrite membrane	34	24	10.74	1.3e-06	down
+CC	GO:0005930	axoneme	82	63	25.9	9.4e-06	down
+CC	GO:0045211	postsynaptic membrane	86	48	27.16	1.2e-05	down
+CC	GO:0005892	acetylcholine-gated channel complex	12	11	3.79	2.6e-05	down
+CC	GO:0001669	acrosomal vesicle	45	27	14.21	2.9e-05	down
+CC	GO:0042734	presynaptic membrane	58	32	18.32	3.1e-05	down
+CC	GO:0036156	inner dynein arm	9	9	2.84	3.1e-05	down
+CC	GO:0005814	centriole	63	35	19.9	6.6e-05	down
+CC	GO:0030992	intraciliary transport particle B	11	10	3.47	7.6e-05	down
+CC	GO:0005891	voltage-gated calcium channel complex	15	13	4.74	0.00012	down
+CC	GO:0071683	sensory dendrite	13	11	4.11	0.00012	down
+CC	GO:0043679	axon terminus	129	54	40.74	0.00016	down
+CC	GO:0036126	sperm flagellum	51	30	16.11	0.00020	down
+CC	GO:0036038	MKS complex	10	9	3.16	0.00022	down
+CC	GO:0044292	dendrite terminus	20	13	6.32	0.00033	down
+CC	GO:0009897	external side of plasma membrane	58	31	18.32	0.00043	down
+CC	GO:0008074	guanylate cyclase complex, soluble	18	13	5.68	0.00047	down
+CC	GO:0008021	synaptic vesicle	134	58	42.32	0.00075	down
+CC	GO:0005796	Golgi lumen	23	15	7.26	0.00092	down
+CC	GO:0005929	cilium	326	194	102.95	0.00099	down
+CC	GO:0034451	centriolar satellite	21	14	6.63	0.00099	down
+CC	GO:0043025	neuronal cell body	450	183	142.11	0.00116	down

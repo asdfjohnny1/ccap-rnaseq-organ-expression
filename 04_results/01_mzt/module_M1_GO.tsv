@@ -1,0 +1,91 @@
+ontology	GO.ID	Term	Annotated	Significant	Expected	weight01_fisher
+BP	GO:0006090	pyruvate metabolic process	73	20	5.2	5.3e-07
+BP	GO:0034030	ribonucleoside bisphosphate biosynthetic...	44	14	3.14	1.1e-06
+BP	GO:0034033	purine nucleoside bisphosphate biosynthe...	44	14	3.14	1.1e-06
+BP	GO:0006094	gluconeogenesis	56	12	3.99	9.4e-06
+BP	GO:0006979	response to oxidative stress	341	43	24.3	1.4e-05
+BP	GO:0009152	purine ribonucleotide biosynthetic proce...	159	26	11.33	1.9e-05
+BP	GO:0046949	fatty-acyl-CoA biosynthetic process	26	10	1.85	1.9e-05
+BP	GO:0007366	periodic partitioning by pair rule gene	8	5	0.57	8.4e-05
+BP	GO:0042593	glucose homeostasis	147	22	10.48	0.00010
+BP	GO:0006749	glutathione metabolic process	55	13	3.92	0.00036
+BP	GO:0008611	ether lipid biosynthetic process	7	4	0.5	0.00075
+BP	GO:0006695	cholesterol biosynthetic process	45	11	3.21	0.00077
+BP	GO:0060359	response to ammonium ion	84	13	5.99	0.00090
+BP	GO:0050848	regulation of calcium-mediated signaling	43	9	3.06	0.00092
+BP	GO:0006085	acetyl-CoA biosynthetic process	15	7	1.07	0.00134
+BP	GO:0006741	NADP+ biosynthetic process	4	3	0.29	0.00136
+BP	GO:0042594	response to starvation	232	36	16.53	0.00144
+BP	GO:0007362	terminal region determination	26	7	1.85	0.00179
+BP	GO:0006520	amino acid metabolic process	220	26	15.68	0.00199
+BP	GO:0033875	ribonucleoside bisphosphate metabolic pr...	95	24	6.77	0.00204
+BP	GO:0034032	purine nucleoside bisphosphate metabolic...	95	24	6.77	0.00204
+BP	GO:0009150	purine ribonucleotide metabolic process	358	41	25.51	0.00207
+BP	GO:0006735	NADH regeneration	14	5	1	0.00210
+BP	GO:0005978	glycogen biosynthetic process	26	7	1.85	0.00238
+BP	GO:0045751	negative regulation of Toll signaling pa...	9	4	0.64	0.00241
+BP	GO:0040015	negative regulation of multicellular org...	15	5	1.07	0.00297
+BP	GO:0034379	very-low-density lipoprotein particle as...	15	5	1.07	0.00297
+BP	GO:0007344	pronuclear fusion	5	3	0.36	0.00323
+BP	GO:0006212	uracil catabolic process	5	3	0.36	0.00323
+BP	GO:0043616	keratinocyte proliferation	24	4	1.71	0.00323
+MF	GO:0008374	O-acyltransferase activity	35	8	2.51	0.00059
+MF	GO:0004745	all-trans-retinol dehydrogenase (NAD+) a...	4	3	0.29	0.00139
+MF	GO:0005536	D-glucose binding	9	4	0.65	0.00247
+MF	GO:0008239	dipeptidyl-peptidase activity	9	4	0.65	0.00247
+MF	GO:0050661	NADP binding	24	6	1.72	0.00417
+MF	GO:0005009	insulin receptor activity	2	2	0.14	0.00514
+MF	GO:0004471	malate dehydrogenase (decarboxylating) (...	2	2	0.14	0.00514
+MF	GO:0004473	malate dehydrogenase (decarboxylating) (...	2	2	0.14	0.00514
+MF	GO:0004364	glutathione transferase activity	31	7	2.22	0.00543
+MF	GO:0000062	fatty-acyl-CoA binding	15	5	1.08	0.00572
+MF	GO:0005545	1-phosphatidylinositol binding	11	4	0.79	0.00576
+MF	GO:0032559	adenyl ribonucleotide binding	230	30	16.51	0.00664
+MF	GO:0004029	aldehyde dehydrogenase (NAD+) activity	8	4	0.57	0.01028
+MF	GO:0080019	alcohol-forming very long-chain fatty ac...	7	3	0.5	0.01034
+MF	GO:0000900	mRNA regulatory element binding translat...	20	5	1.44	0.01172
+MF	GO:0015318	inorganic molecular entity transmembrane...	407	33	29.21	0.01202
+MF	GO:0004177	aminopeptidase activity	30	7	2.15	0.01450
+MF	GO:0003988	acetyl-CoA C-acyltransferase activity	7	4	0.5	0.01458
+MF	GO:0002134	UTP binding	3	2	0.22	0.01469
+MF	GO:0032896	palmitoyl-CoA 9-desaturase activity	3	2	0.22	0.01469
+MF	GO:0031698	beta-2 adrenergic receptor binding	3	2	0.22	0.01469
+MF	GO:0004359	glutaminase activity	3	2	0.22	0.01469
+MF	GO:0032551	pyrimidine ribonucleoside binding	3	2	0.22	0.01469
+MF	GO:0005324	long-chain fatty acid transmembrane tran...	3	2	0.22	0.01469
+MF	GO:1990050	phosphatidic acid transfer activity	3	2	0.22	0.01469
+MF	GO:0004806	triacylglycerol lipase activity	14	4	1	0.01470
+MF	GO:0042802	identical protein binding	924	90	66.32	0.01559
+MF	GO:0016208	AMP binding	8	3	0.57	0.01566
+MF	GO:0043560	insulin receptor substrate binding	8	3	0.57	0.01566
+MF	GO:0042803	protein homodimerization activity	516	50	37.03	0.01599
+CC	GO:0005811	lipid droplet	58	12	3.98	0.00046
+CC	GO:0005759	mitochondrial matrix	334	32	22.91	0.00069
+CC	GO:0030018	Z disc	80	14	5.49	0.00096
+CC	GO:0005903	brush border	74	12	5.08	0.00128
+CC	GO:0043209	myelin sheath	117	18	8.03	0.00164
+CC	GO:0032432	actin filament bundle	36	7	2.47	0.00207
+CC	GO:0044841	gut granule membrane	5	3	0.34	0.00289
+CC	GO:0035182	female germline ring canal outer rim	2	2	0.14	0.00470
+CC	GO:0031428	box C/D methylation guide snoRNP complex	6	3	0.41	0.00549
+CC	GO:0001726	ruffle	89	12	6.11	0.00787
+CC	GO:0005902	microvillus	43	8	2.95	0.00795
+CC	GO:1904813	ficolin-1-rich granule lumen	82	12	5.63	0.00959
+CC	GO:0044294	dendritic growth cone	8	3	0.55	0.01385
+CC	GO:0030315	T-tubule	22	5	1.51	0.01478
+CC	GO:0032040	small-subunit processome	32	6	2.2	0.01985
+CC	GO:0005615	extracellular space	404	37	27.71	0.02017
+CC	GO:0035371	microtubule plus-end	16	4	1.1	0.02054
+CC	GO:0005899	insulin receptor complex	4	2	0.27	0.02568
+CC	GO:0034455	t-UTP complex	4	2	0.27	0.02568
+CC	GO:0046581	intercellular canaliculus	4	2	0.27	0.02568
+CC	GO:1904115	axon cytoplasm	10	3	0.69	0.02678
+CC	GO:0005576	extracellular region	807	76	55.36	0.02958
+CC	GO:0043202	lysosomal lumen	36	6	2.47	0.03390
+CC	GO:0035145	exon-exon junction complex	11	3	0.75	0.03499
+CC	GO:0097228	sperm principal piece	11	3	0.75	0.03499
+CC	GO:0005765	lysosomal membrane	111	12	7.61	0.03676
+CC	GO:0014069	postsynaptic density	135	17	9.26	0.04020
+CC	GO:0033162	melanosome membrane	5	2	0.34	0.04087
+CC	GO:0035183	female germline ring canal inner rim	5	2	0.34	0.04087
+CC	GO:0035686	sperm fibrous sheath	5	2	0.34	0.04087

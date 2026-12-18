@@ -1,0 +1,4 @@
+organ	total_expressed	pct_private	approach
+Distal ovary	7902	0.26575550493545935	Split compartments
+Proximal ovary	7957	0.18851325876586653	Split compartments
+Ovary	8188	2.1861260381045433	Merged ovary

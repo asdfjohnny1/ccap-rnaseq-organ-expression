@@ -1,0 +1,151 @@
+tissue	GO.ID	Term	Annotated	Significant	Expected	weight01_fisher
+Accessory_Gland	GO:0021983	pituitary gland development	25	4	0.14	9.1e-06
+Accessory_Gland	GO:0061853	regulation of neuroblast migration	3	2	0.02	8.8e-05
+Accessory_Gland	GO:2000746	regulation of defecation rhythm	3	2	0.02	8.8e-05
+Accessory_Gland	GO:0010909	positive regulation of heparan sulfate p...	5	2	0.03	0.00029
+Accessory_Gland	GO:2000675	negative regulation of type B pancreatic...	6	2	0.03	0.00043
+Accessory_Gland	GO:0045610	regulation of hemocyte differentiation	29	3	0.16	0.00051
+Accessory_Gland	GO:0043570	maintenance of DNA repeat elements	7	2	0.04	0.00061
+Accessory_Gland	GO:0030538	embryonic genitalia morphogenesis	7	2	0.04	0.00061
+Accessory_Gland	GO:0048625	myoblast fate commitment	7	2	0.04	0.00061
+Accessory_Gland	GO:0007500	mesodermal cell fate determination	7	2	0.04	0.00061
+Accessory_Gland	GO:0010085	polarity specification of proximal/dista...	7	2	0.04	0.00061
+Accessory_Gland	GO:0048619	embryonic hindgut morphogenesis	48	3	0.26	0.00077
+Accessory_Gland	GO:0043282	chordate pharyngeal muscle development	8	2	0.04	0.00080
+Accessory_Gland	GO:0034220	monoatomic ion transmembrane transport	670	6	3.67	0.00099
+Accessory_Gland	GO:1901142	insulin metabolic process	9	2	0.05	0.00103
+Accessory_Gland	GO:0009593	detection of chemical stimulus	81	6	0.44	0.00124
+Accessory_Gland	GO:0040037	negative regulation of fibroblast growth...	11	2	0.06	0.00156
+Accessory_Gland	GO:0090254	cell elongation involved in imaginal dis...	12	2	0.07	0.00187
+Accessory_Gland	GO:0001582	detection of chemical stimulus involved ...	13	2	0.07	0.00220
+Accessory_Gland	GO:0046827	positive regulation of protein export fr...	14	2	0.08	0.00256
+Accessory_Gland	GO:0051897	positive regulation of phosphatidylinosi...	51	3	0.28	0.00266
+Accessory_Gland	GO:0009786	regulation of asymmetric cell division	15	2	0.08	0.00294
+Accessory_Gland	GO:1904837	beta-catenin-TCF complex assembly	17	2	0.09	0.00379
+Accessory_Gland	GO:0045722	positive regulation of gluconeogenesis	19	2	0.1	0.00473
+Accessory_Gland	GO:0007223	Wnt signaling pathway, calcium modulatin...	19	2	0.1	0.00473
+Accessory_Gland	GO:0060325	face morphogenesis	20	2	0.11	0.00523
+Accessory_Gland	GO:0045599	negative regulation of fat cell differen...	20	2	0.11	0.00523
+Accessory_Gland	GO:0051782	negative regulation of cell division	20	2	0.11	0.00523
+Accessory_Gland	GO:0035293	chitin-based larval cuticle pattern form...	20	2	0.11	0.00523
+Accessory_Gland	GO:1904777	negative regulation of protein localizat...	1	1	0.01	0.00548
+Abdomen	GO:0006508	proteolysis	940	40	23.12	1.0e-15
+Abdomen	GO:0040003	chitin-based cuticle development	115	17	2.83	1.4e-10
+Abdomen	GO:0000023	maltose metabolic process	9	5	0.22	9.9e-07
+Abdomen	GO:0044245	polysaccharide digestion	6	4	0.15	5.1e-06
+Abdomen	GO:0007623	circadian rhythm	235	13	5.78	5.7e-06
+Abdomen	GO:0007622	rhythmic behavior	126	7	3.1	1.2e-05
+Abdomen	GO:0050830	defense response to Gram-positive bacter...	101	11	2.48	3.5e-05
+Abdomen	GO:0007218	neuropeptide signaling pathway	58	8	1.43	7.7e-05
+Abdomen	GO:0008049	male courtship behavior	64	8	1.57	9.9e-05
+Abdomen	GO:0008343	adult feeding behavior	13	4	0.32	0.00021
+Abdomen	GO:0042595	behavioral response to starvation	16	4	0.39	0.00051
+Abdomen	GO:0060576	intestinal epithelial cell development	18	4	0.44	0.00083
+Abdomen	GO:0023019	signal transduction involved in regulati...	9	3	0.22	0.00110
+Abdomen	GO:1905039	carboxylic acid transmembrane transport	129	10	3.17	0.00125
+Abdomen	GO:0010383	cell wall polysaccharide metabolic proce...	6	3	0.15	0.00176
+Abdomen	GO:0019236	response to pheromone	11	3	0.27	0.00209
+Abdomen	GO:0003333	amino acid transmembrane transport	74	7	1.82	0.00218
+Abdomen	GO:0060346	bone trabecula formation	4	2	0.1	0.00349
+Abdomen	GO:0030510	regulation of BMP signaling pathway	78	6	1.92	0.00427
+Abdomen	GO:0008345	larval locomotory behavior	32	5	0.79	0.00450
+Abdomen	GO:0007508	larval heart development	5	2	0.12	0.00573
+Abdomen	GO:0010045	response to nickel cation	5	2	0.12	0.00573
+Abdomen	GO:0035177	larval foraging behavior	5	2	0.12	0.00573
+Abdomen	GO:0007618	mating	136	9	3.34	0.00623
+Abdomen	GO:0009744	response to sucrose	24	4	0.59	0.00763
+Abdomen	GO:0019731	antibacterial humoral response	47	4	1.16	0.00769
+Abdomen	GO:0006572	L-tyrosine catabolic process	6	2	0.15	0.00846
+Abdomen	GO:0048703	embryonic viscerocranium morphogenesis	18	3	0.44	0.00910
+Abdomen	GO:0016266	protein O-linked glycosylation via N-ace...	18	3	0.44	0.00910
+Abdomen	GO:1900075	positive regulation of neuromuscular syn...	7	2	0.17	0.01165
+Testes	GO:0003341	cilium movement	114	51	7.02	3.7e-23
+Testes	GO:0050911	detection of chemical stimulus involved ...	23	12	1.42	1.9e-09
+Testes	GO:0036158	outer dynein arm assembly	16	10	0.98	4.1e-09
+Testes	GO:0001582	detection of chemical stimulus involved ...	13	9	0.8	6.7e-09
+Testes	GO:0035725	sodium ion transmembrane transport	96	23	5.91	7.5e-09
+Testes	GO:0036159	inner dynein arm assembly	14	9	0.86	1.8e-08
+Testes	GO:0071462	cellular response to water stimulus	12	8	0.74	5.2e-08
+Testes	GO:0050913	sensory perception of bitter taste	19	9	1.17	4.2e-07
+Testes	GO:0034220	monoatomic ion transmembrane transport	670	85	41.23	5.2e-07
+Testes	GO:0030317	flagellated sperm motility	65	20	4	1.6e-06
+Testes	GO:0008049	male courtship behavior	64	14	3.94	1.8e-06
+Testes	GO:0042756	drinking behavior	12	7	0.74	1.9e-06
+Testes	GO:0010037	response to carbon dioxide	17	8	1.05	2.9e-06
+Testes	GO:1905515	non-motile cilium assembly	51	12	3.14	6.3e-06
+Testes	GO:0035082	axoneme assembly	64	34	3.94	1.4e-05
+Testes	GO:0060271	cilium assembly	233	62	14.34	1.5e-05
+Testes	GO:0007635	chemosensory behavior	118	13	7.26	2.1e-05
+Testes	GO:0007018	microtubule-based movement	269	71	16.56	2.2e-05
+Testes	GO:0098703	calcium ion import across plasma membran...	12	6	0.74	3.5e-05
+Testes	GO:0035002	liquid clearance, open tracheal system	17	7	1.05	3.6e-05
+Testes	GO:0044458	motile cilium assembly	43	15	2.65	3.8e-05
+Testes	GO:1904491	protein localization to ciliary transiti...	8	5	0.49	4.1e-05
+Testes	GO:0007286	spermatid development	167	28	10.28	4.4e-05
+Testes	GO:0042866	pyruvate biosynthetic process	30	9	1.85	5.2e-05
+Testes	GO:0007165	signal transduction	2422	145	149.06	5.5e-05
+Testes	GO:0060079	excitatory postsynaptic potential	48	12	2.95	8.0e-05
+Testes	GO:0060402	calcium ion transport into cytosol	67	10	4.12	8.3e-05
+Testes	GO:0032501	multicellular organismal process	4524	286	278.43	9.6e-05
+Testes	GO:0007288	sperm axoneme assembly	20	7	1.23	0.00012
+Testes	GO:0009435	NAD+ biosynthetic process	23	8	1.42	0.00017
+Distal_Ovary	GO:0097503	sialylation	1	1	0	0.0015
+Distal_Ovary	GO:0060223	retinal rod cell fate commitment	1	1	0	0.0015
+Distal_Ovary	GO:0060226	negative regulation of retinal cone cell...	1	1	0	0.0015
+Distal_Ovary	GO:0060040	retinal bipolar neuron differentiation	2	1	0	0.0031
+Distal_Ovary	GO:0051283	negative regulation of sequestering of c...	52	2	0.08	0.0042
+Distal_Ovary	GO:0007540	sex determination, establishment of X:A ...	3	1	0	0.0046
+Distal_Ovary	GO:0061076	negative regulation of neural retina dev...	3	1	0	0.0046
+Distal_Ovary	GO:0060031	mediolateral intercalation	3	1	0	0.0046
+Distal_Ovary	GO:0033292	T-tubule organization	3	1	0	0.0046
+Distal_Ovary	GO:1902870	negative regulation of amacrine cell dif...	3	1	0	0.0046
+Distal_Ovary	GO:0009269	response to desiccation	4	1	0.01	0.0061
+Distal_Ovary	GO:0016200	synaptic target attraction	4	1	0.01	0.0061
+Distal_Ovary	GO:1901387	positive regulation of voltage-gated cal...	5	1	0.01	0.0076
+Distal_Ovary	GO:0071678	olfactory bulb axon guidance	5	1	0.01	0.0076
+Distal_Ovary	GO:0038001	paracrine signaling	6	1	0.01	0.0091
+Distal_Ovary	GO:0006054	N-acetylneuraminate metabolic process	7	1	0.01	0.0107
+Distal_Ovary	GO:0090597	nematode male tail mating organ morphoge...	7	1	0.01	0.0107
+Distal_Ovary	GO:0007402	ganglion mother cell fate determination	8	1	0.01	0.0122
+Distal_Ovary	GO:0046672	positive regulation of compound eye reti...	8	1	0.01	0.0122
+Distal_Ovary	GO:0060729	intestinal epithelial structure maintena...	8	1	0.01	0.0122
+Distal_Ovary	GO:0040003	chitin-based cuticle development	115	2	0.18	0.0128
+Distal_Ovary	GO:0010880	regulation of release of sequestered cal...	10	1	0.02	0.0152
+Distal_Ovary	GO:0050965	detection of temperature stimulus involv...	12	1	0.02	0.0182
+Distal_Ovary	GO:0070593	dendrite self-avoidance	13	1	0.02	0.0197
+Distal_Ovary	GO:0071526	semaphorin-plexin signaling pathway	15	1	0.02	0.0227
+Distal_Ovary	GO:0036098	male germ-line stem cell population main...	16	1	0.02	0.0242
+Distal_Ovary	GO:0002089	lens morphogenesis in camera-type eye	17	1	0.03	0.0257
+Distal_Ovary	GO:0043052	thermotaxis	17	1	0.03	0.0257
+Distal_Ovary	GO:0043153	entrainment of circadian clock by photop...	18	1	0.03	0.0272
+Distal_Ovary	GO:0003009	skeletal muscle contraction	18	1	0.03	0.0272
+Proximal_Ovary	GO:0050911	detection of chemical stimulus involved ...	23	2	0.03	0.00036
+Proximal_Ovary	GO:0006965	positive regulation of biosynthetic proc...	7	1	0.01	0.00889
+Proximal_Ovary	GO:0071329	cellular response to sucrose stimulus	7	1	0.01	0.00889
+Proximal_Ovary	GO:0007165	signal transduction	2422	4	3.09	0.01700
+Proximal_Ovary	GO:0046959	habituation	14	1	0.02	0.01771
+Proximal_Ovary	GO:0006967	positive regulation of antifungal peptid...	17	1	0.02	0.02146
+Proximal_Ovary	GO:0045752	positive regulation of Toll signaling pa...	18	1	0.02	0.02271
+Proximal_Ovary	GO:0007212	G protein-coupled dopamine receptor sign...	26	1	0.03	0.03266
+Proximal_Ovary	GO:0007189	adenylate cyclase-activating G protein-c...	32	1	0.04	0.04006
+Proximal_Ovary	GO:0007526	larval somatic muscle development	33	1	0.04	0.04129
+Proximal_Ovary	GO:0009593	detection of chemical stimulus	81	3	0.1	0.04224
+Proximal_Ovary	GO:0050909	sensory perception of taste	40	1	0.05	0.04984
+Proximal_Ovary	GO:0035075	response to ecdysone	45	1	0.06	0.05591
+Proximal_Ovary	GO:0007310	oocyte dorsal/ventral axis specification	45	1	0.06	0.05591
+Proximal_Ovary	GO:0007608	sensory perception of smell	90	3	0.11	0.06651
+Proximal_Ovary	GO:0006749	glutathione metabolic process	57	1	0.07	0.07034
+Proximal_Ovary	GO:0007187	G protein-coupled receptor signaling pat...	57	1	0.07	0.07034
+Proximal_Ovary	GO:0019933	cAMP-mediated signaling	61	1	0.08	0.07511
+Proximal_Ovary	GO:0048149	behavioral response to ethanol	65	1	0.08	0.07985
+Proximal_Ovary	GO:0006518	peptide metabolic process	461	2	0.59	0.09790
+Proximal_Ovary	GO:0032501	multicellular organismal process	4524	8	5.76	0.09834
+Proximal_Ovary	GO:0032502	developmental process	3990	3	5.08	0.11262
+Proximal_Ovary	GO:0008045	motor neuron axon guidance	96	1	0.12	0.11587
+Proximal_Ovary	GO:0050829	defense response to Gram-negative bacter...	103	1	0.13	0.12382
+Proximal_Ovary	GO:0010469	regulation of signaling receptor activit...	114	1	0.15	0.13620
+Proximal_Ovary	GO:0008306	associative learning	124	1	0.16	0.14731
+Proximal_Ovary	GO:0009267	cellular response to starvation	142	1	0.18	0.16698
+Proximal_Ovary	GO:0034250	positive regulation of amide metabolic p...	154	1	0.2	0.17987
+Proximal_Ovary	GO:0031334	positive regulation of protein-containin...	157	1	0.2	0.18307
+Proximal_Ovary	GO:0000578	embryonic axis specification	174	1	0.22	0.20095

@@ -1,0 +1,101 @@
+
+groupGOTerms: 	GOBPTerm, GOMFTerm, GOCCTerm environments built.
+
+Building most specific GOs .....
+	( 12721 GO terms found. )
+
+Build GO DAG topology ..........
+	( 13112 GO terms and 28660 relations. )
+
+Annotating nodes ...............
+	( 7137 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 3385 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 18:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 17:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 16:	8 nodes to be scored	(4 eliminated genes)
+
+	 Level 15:	23 nodes to be scored	(5 eliminated genes)
+
+	 Level 14:	21 nodes to be scored	(54 eliminated genes)
+
+	 Level 13:	34 nodes to be scored	(292 eliminated genes)
+
+	 Level 12:	74 nodes to be scored	(617 eliminated genes)
+
+	 Level 11:	182 nodes to be scored	(916 eliminated genes)
+
+	 Level 10:	292 nodes to be scored	(1958 eliminated genes)
+
+	 Level 9:	406 nodes to be scored	(2945 eliminated genes)
+
+	 Level 8:	495 nodes to be scored	(4120 eliminated genes)
+
+	 Level 7:	544 nodes to be scored	(4866 eliminated genes)
+
+	 Level 6:	564 nodes to be scored	(5792 eliminated genes)
+
+	 Level 5:	422 nodes to be scored	(6474 eliminated genes)
+
+	 Level 4:	222 nodes to be scored	(6907 eliminated genes)
+
+	 Level 3:	76 nodes to be scored	(7043 eliminated genes)
+
+	 Level 2:	17 nodes to be scored	(7077 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7131 eliminated genes)
+
+Building most specific GOs .....
+	( 12721 GO terms found. )
+
+Build GO DAG topology ..........
+	( 13112 GO terms and 28660 relations. )
+
+Annotating nodes ...............
+	( 7137 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 2055 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 16:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 15:	4 nodes to be scored	(0 eliminated genes)
+
+	 Level 14:	10 nodes to be scored	(50 eliminated genes)
+
+	 Level 13:	22 nodes to be scored	(101 eliminated genes)
+
+	 Level 12:	55 nodes to be scored	(467 eliminated genes)
+
+	 Level 11:	101 nodes to be scored	(1199 eliminated genes)
+
+	 Level 10:	158 nodes to be scored	(2114 eliminated genes)
+
+	 Level 9:	219 nodes to be scored	(3007 eliminated genes)
+
+	 Level 8:	262 nodes to be scored	(4123 eliminated genes)
+
+	 Level 7:	338 nodes to be scored	(4840 eliminated genes)
+
+	 Level 6:	356 nodes to be scored	(5489 eliminated genes)
+
+	 Level 5:	282 nodes to be scored	(6335 eliminated genes)
+
+	 Level 4:	166 nodes to be scored	(6806 eliminated genes)
+
+	 Level 3:	63 nodes to be scored	(7014 eliminated genes)
+
+	 Level 2:	16 nodes to be scored	(7068 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7131 eliminated genes)
+'select()' returned 1:1 mapping between keys and columns

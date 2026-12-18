@@ -1,0 +1,91 @@
+ontology	GO.ID	Term	Annotated	Significant	Expected	weight01_fisher
+BP	GO:0043043	peptide biosynthetic process	377	347	249.87	< 1e-30
+BP	GO:0043604	amide biosynthetic process	413	387	273.73	< 1e-30
+BP	GO:0015833	peptide transport	985	806	652.85	< 1e-30
+BP	GO:0000398	mRNA splicing, via spliceosome	312	290	206.79	2.7e-17
+BP	GO:0006886	intracellular protein transport	677	593	448.71	6.2e-17
+BP	GO:0071166	ribonucleoprotein complex localization	113	110	74.9	3.2e-15
+BP	GO:0002181	cytoplasmic translation	118	114	78.21	3.6e-15
+BP	GO:0070972	protein localization to endoplasmic reti...	87	87	57.66	9.2e-15
+BP	GO:0006611	protein export from nucleus	147	137	97.43	1.1e-14
+BP	GO:0072657	protein localization to membrane	355	297	235.29	1.5e-14
+BP	GO:0000184	nuclear-transcribed mRNA catabolic proce...	83	82	55.01	1.7e-13
+BP	GO:0006413	translational initiation	142	138	94.12	2.0e-13
+BP	GO:0070125	mitochondrial translational elongation	66	66	43.74	1.4e-12
+BP	GO:0043161	proteasome-mediated ubiquitin-dependent ...	293	245	194.2	2.2e-12
+BP	GO:0070126	mitochondrial translational termination	69	68	45.73	1.5e-11
+BP	GO:0006406	mRNA export from nucleus	95	92	62.96	7.7e-11
+BP	GO:0006614	SRP-dependent cotranslational protein ta...	63	63	41.76	1.3e-10
+BP	GO:0016579	protein deubiquitination	145	134	96.1	2.7e-10
+BP	GO:0016310	phosphorylation	1107	854	733.71	3.3e-09
+BP	GO:0006283	transcription-coupled nucleotide-excisio...	62	60	41.09	4.0e-09
+BP	GO:0006888	endoplasmic reticulum to Golgi vesicle-m...	126	119	83.51	1.0e-08
+BP	GO:0043066	negative regulation of apoptotic process	482	366	319.46	2.6e-08
+BP	GO:0022618	protein-RNA complex assembly	192	179	127.26	7.7e-08
+BP	GO:0030307	positive regulation of cell growth	144	117	95.44	7.8e-08
+BP	GO:0050821	protein stabilization	133	115	88.15	8.4e-08
+BP	GO:0090087	regulation of peptide transport	365	265	241.92	1.3e-07
+BP	GO:0051276	chromosome organization	819	658	542.82	2.1e-07
+BP	GO:0007005	mitochondrion organization	380	329	251.86	2.3e-07
+BP	GO:0044403	biological process involved in symbiotic...	259	223	171.66	2.6e-07
+BP	GO:0008340	determination of adult lifespan	293	233	194.2	2.7e-07
+MF	GO:0003735	structural constituent of ribosome	157	155	105.52	1.1e-24
+MF	GO:0003723	RNA binding	659	594	442.92	1.7e-20
+MF	GO:1901363	heterocyclic compound binding	1810	1404	1216.51	4.9e-20
+MF	GO:0005515	protein binding	3520	2617	2365.82	1.4e-13
+MF	GO:0042393	histone binding	116	109	77.96	2.5e-12
+MF	GO:0005524	ATP binding	204	178	137.11	2.1e-11
+MF	GO:0031267	small GTPase binding	275	230	184.83	2.9e-10
+MF	GO:0031625	ubiquitin protein ligase binding	194	168	130.39	3.1e-10
+MF	GO:0042802	identical protein binding	938	692	630.44	2.0e-09
+MF	GO:0003729	mRNA binding	251	216	168.7	5.5e-09
+MF	GO:0008135	translation factor activity, RNA binding	70	66	47.05	4.4e-08
+MF	GO:0003743	translation initiation factor activity	40	40	26.88	1.2e-07
+MF	GO:0019904	protein domain specific binding	460	366	309.17	1.1e-06
+MF	GO:0003724	RNA helicase activity	58	53	38.98	9.5e-06
+MF	GO:0005096	GTPase activator activity	101	87	67.88	1.1e-05
+MF	GO:0003725	double-stranded RNA binding	38	37	25.54	1.1e-05
+MF	GO:0000049	tRNA binding	40	38	26.88	2.5e-05
+MF	GO:0016887	ATP hydrolysis activity	293	228	196.93	3.1e-05
+MF	GO:0003924	GTPase activity	117	98	78.64	3.8e-05
+MF	GO:0003779	actin binding	178	144	119.64	6.1e-05
+MF	GO:0003682	chromatin binding	357	274	239.94	6.6e-05
+MF	GO:0140034	methylation-dependent protein binding	37	35	24.87	7.1e-05
+MF	GO:0004843	cysteine-type deubiquitinase activity	37	35	24.87	0.00014
+MF	GO:0003684	damaged DNA binding	34	32	22.85	0.00015
+MF	GO:0003713	transcription coactivator activity	206	162	138.45	0.00017
+MF	GO:0005085	guanyl-nucleotide exchange factor activi...	110	91	73.93	0.00018
+MF	GO:0019899	enzyme binding	1289	1020	866.35	0.00023
+MF	GO:0019903	protein phosphatase binding	94	88	63.18	0.00028
+MF	GO:0004722	protein serine/threonine phosphatase act...	44	40	29.57	0.00030
+MF	GO:0017124	SH3 domain binding	48	43	32.26	0.00030
+CC	GO:0005829	cytosol	2510	2054	1702.73	< 1e-30
+CC	GO:0005654	nucleoplasm	1875	1577	1271.96	< 1e-30
+CC	GO:0005730	nucleolus	583	505	395.49	1.6e-22
+CC	GO:0016607	nuclear speck	226	201	153.31	1.5e-13
+CC	GO:0005634	nucleus	3394	2698	2302.41	6.0e-13
+CC	GO:1990904	ribonucleoprotein complex	673	615	456.55	2.7e-10
+CC	GO:0005743	mitochondrial inner membrane	352	300	238.79	5.1e-10
+CC	GO:0005739	mitochondrion	1018	837	690.59	1.8e-09
+CC	GO:0005769	early endosome	177	160	120.07	2.2e-09
+CC	GO:0005737	cytoplasm	5258	3977	3566.91	1.0e-08
+CC	GO:0022625	cytosolic large ribosomal subunit	55	54	37.31	1.3e-08
+CC	GO:0005762	mitochondrial large ribosomal subunit	52	51	35.28	4.1e-08
+CC	GO:0048471	perinuclear region of cytoplasm	411	329	278.81	7.9e-08
+CC	GO:0000139	Golgi membrane	255	209	172.99	3.4e-07
+CC	GO:0022627	cytosolic small ribosomal subunit	37	37	25.1	5.6e-07
+CC	GO:0099568	cytoplasmic region	349	233	236.75	1.1e-06
+CC	GO:0005794	Golgi apparatus	674	540	457.23	1.1e-06
+CC	GO:0005700	polytene chromosome	179	161	121.43	1.5e-06
+CC	GO:0000932	P-body	54	51	36.63	2.2e-06
+CC	GO:0016592	mediator complex	32	32	21.71	3.9e-06
+CC	GO:0032040	small-subunit processome	32	32	21.71	3.9e-06
+CC	GO:0005763	mitochondrial small ribosomal subunit	32	32	21.71	3.9e-06
+CC	GO:0034399	nuclear periphery	109	97	73.94	4.4e-06
+CC	GO:0005938	cell cortex	249	200	168.92	4.6e-06
+CC	GO:0005622	intracellular anatomical structure	6442	4836	4370.11	4.7e-06
+CC	GO:0016591	RNA polymerase II, holoenzyme	96	91	65.12	5.3e-06
+CC	GO:0071013	catalytic step 2 spliceosome	88	83	59.7	7.9e-06
+CC	GO:0005793	endoplasmic reticulum-Golgi intermediate...	49	48	33.24	8.3e-06
+CC	GO:0031965	nuclear membrane	168	132	113.97	1.7e-05
+CC	GO:0071007	U2-type catalytic step 2 spliceosome	27	27	18.32	2.8e-05

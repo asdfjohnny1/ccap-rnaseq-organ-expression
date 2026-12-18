@@ -1,0 +1,31 @@
+GO.ID	Term	Annotated	Significant	Expected	weight01_fisher
+GO:0006805	xenobiotic metabolic process	66	10	1.52	1.8e-06
+GO:0015837	amine transport	56	4	1.29	1.2e-05
+GO:0007608	sensory perception of smell	64	10	1.47	2.6e-05
+GO:0060346	bone trabecula formation	4	3	0.09	4.7e-05
+GO:0098656	monoatomic anion transmembrane transport	200	17	4.6	8.1e-05
+GO:0072488	ammonium transmembrane transport	14	4	0.32	0.00022
+GO:0043252	sodium-independent organic anion transpo...	8	3	0.18	0.00061
+GO:0071449	cellular response to lipid hydroperoxide	3	2	0.07	0.00155
+GO:0008295	spermidine biosynthetic process	3	2	0.07	0.00155
+GO:0097164	ammonium ion metabolic process	98	8	2.25	0.00178
+GO:0007595	lactation	25	4	0.57	0.00233
+GO:0021997	neural plate axis specification	4	2	0.09	0.00305
+GO:0071316	cellular response to nicotine	4	2	0.09	0.00305
+GO:0006560	proline metabolic process	4	2	0.09	0.00305
+GO:0051412	response to corticosterone	14	3	0.32	0.00360
+GO:1901652	response to peptide	572	18	13.14	0.00412
+GO:0042403	thyroid hormone metabolic process	5	2	0.11	0.00501
+GO:0006642	triglyceride mobilization	5	2	0.11	0.00501
+GO:0006855	xenobiotic transmembrane transport	53	5	1.22	0.00711
+GO:0051235	maintenance of location	202	7	4.64	0.00726
+GO:0048265	response to pain	16	3	0.37	0.00734
+GO:1990834	response to odorant	6	2	0.14	0.00741
+GO:0019509	L-methionine salvage from methylthioaden...	6	2	0.14	0.00741
+GO:0090023	positive regulation of neutrophil chemot...	6	2	0.14	0.00741
+GO:0034379	very-low-density lipoprotein particle as...	18	3	0.41	0.00754
+GO:0032496	response to lipopolysaccharide	113	6	2.6	0.00776
+GO:1902476	chloride transmembrane transport	35	4	0.8	0.00808
+GO:0043062	extracellular structure organization	171	7	3.93	0.00810
+GO:0033627	cell adhesion mediated by integrin	39	4	0.9	0.01009
+GO:0071374	cellular response to parathyroid hormone...	7	2	0.16	0.01022

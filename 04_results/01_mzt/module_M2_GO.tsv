@@ -1,0 +1,91 @@
+ontology	GO.ID	Term	Annotated	Significant	Expected	weight01_fisher
+BP	GO:0030913	paranodal junction assembly	5	4	0.25	2.8e-05
+BP	GO:0035297	regulation of Malpighian tubule diameter	5	4	0.25	2.8e-05
+BP	GO:0035151	regulation of tube size, open tracheal s...	50	7	2.46	4.7e-05
+BP	GO:0008362	chitin-based embryonic cuticle biosynthe...	22	7	1.08	5.9e-05
+BP	GO:0051006	positive regulation of lipoprotein lipas...	6	4	0.3	8.0e-05
+BP	GO:2001028	positive regulation of endothelial cell ...	13	5	0.64	0.00012
+BP	GO:0043031	negative regulation of macrophage activa...	3	3	0.15	0.00012
+BP	GO:0002175	protein localization to paranode region ...	3	3	0.15	0.00012
+BP	GO:0090340	positive regulation of secretion of lyso...	3	3	0.15	0.00012
+BP	GO:0090341	negative regulation of secretion of lyso...	3	3	0.15	0.00012
+BP	GO:0090187	positive regulation of pancreatic juice ...	3	3	0.15	0.00012
+BP	GO:0090108	positive regulation of high-density lipo...	3	3	0.15	0.00012
+BP	GO:0035074	pupation	7	4	0.34	0.00018
+BP	GO:0035180	larval wandering behavior	4	3	0.2	0.00046
+BP	GO:0071205	protein localization to juxtaparanode re...	4	3	0.2	0.00046
+BP	GO:0010887	negative regulation of cholesterol stora...	4	3	0.2	0.00046
+BP	GO:0035053	dorsal vessel heart proper cell fate com...	4	3	0.2	0.00046
+BP	GO:0019227	neuronal action potential propagation	4	3	0.2	0.00046
+BP	GO:0061343	cell adhesion involved in heart morphoge...	15	5	0.74	0.00056
+BP	GO:0035073	pupariation	15	5	0.74	0.00056
+BP	GO:0010745	negative regulation of macrophage derive...	9	4	0.44	0.00060
+BP	GO:0007298	border follicle cell migration	119	15	5.86	0.00069
+BP	GO:0007416	synapse assembly	229	17	11.27	0.00086
+BP	GO:0048550	negative regulation of pinocytosis	5	3	0.25	0.00110
+BP	GO:0060336	negative regulation of type II interfero...	5	3	0.25	0.00110
+BP	GO:0042420	dopamine catabolic process	5	3	0.25	0.00110
+BP	GO:0060561	apoptotic process involved in morphogene...	26	6	1.28	0.00136
+BP	GO:0045938	positive regulation of circadian sleep/w...	19	5	0.94	0.00184
+BP	GO:0035188	hatching	8	4	0.39	0.00210
+BP	GO:0060786	regulation of cell differentiation invol...	6	3	0.3	0.00212
+MF	GO:0034191	apolipoprotein A-I receptor binding	4	3	0.2	0.00048
+MF	GO:0032810	sterol response element binding	4	3	0.2	0.00048
+MF	GO:0003707	nuclear steroid receptor activity	9	4	0.45	0.00064
+MF	GO:0004364	glutathione transferase activity	31	7	1.55	0.00069
+MF	GO:0004500	dopamine beta-monooxygenase activity	5	3	0.25	0.00116
+MF	GO:0035100	ecdysone binding	5	3	0.25	0.00116
+MF	GO:0046965	nuclear retinoid X receptor binding	11	4	0.55	0.00154
+MF	GO:0050104	L-gulonate 3-dehydrogenase activity	2	2	0.1	0.00250
+MF	GO:0005158	insulin receptor binding	21	5	1.05	0.00321
+MF	GO:0016402	pristanoyl-CoA oxidase activity	7	3	0.35	0.00375
+MF	GO:0071949	FAD binding	16	4	0.8	0.00698
+MF	GO:0004805	trehalose-phosphatase activity	3	2	0.15	0.00726
+MF	GO:0005119	smoothened binding	3	2	0.15	0.00726
+MF	GO:0004984	olfactory receptor activity	10	3	0.5	0.01150
+MF	GO:0016015	morphogen activity	10	3	0.5	0.01150
+MF	GO:0001223	transcription coactivator binding	19	4	0.95	0.01319
+MF	GO:0008083	growth factor activity	19	4	0.95	0.01319
+MF	GO:0005549	odorant binding	20	4	1	0.01586
+MF	GO:0003779	actin binding	172	14	8.62	0.01992
+MF	GO:0042731	PH domain binding	5	2	0.25	0.02264
+MF	GO:0033791	3alpha,7alpha,12alpha-trihydroxy-5beta-c...	5	2	0.25	0.02264
+MF	GO:0030267	glyoxylate reductase (NADPH) activity	5	2	0.25	0.02264
+MF	GO:0004089	carbonate dehydratase activity	5	2	0.25	0.02264
+MF	GO:0016618	hydroxypyruvate reductase [NAD(P)H] acti...	5	2	0.25	0.02264
+MF	GO:0008020	G protein-coupled photoreceptor activity	5	2	0.25	0.02264
+MF	GO:0008046	axon guidance receptor activity	5	2	0.25	0.02264
+MF	GO:0016298	lipase activity	57	8	2.86	0.02939
+MF	GO:0019900	kinase binding	432	22	21.65	0.02992
+MF	GO:0004046	aminoacylase activity	6	2	0.3	0.03284
+MF	GO:0045545	syndecan binding	6	2	0.3	0.03284
+CC	GO:0005615	extracellular space	404	37	19.01	0.00014
+CC	GO:0005886	plasma membrane	1652	118	77.72	0.00030
+CC	GO:0008231	repressor ecdysone receptor complex	4	3	0.19	0.00040
+CC	GO:0008232	activator ecdysone receptor complex	4	3	0.19	0.00040
+CC	GO:0032590	dendrite membrane	20	6	0.94	0.00086
+CC	GO:0033270	paranode region of axon	5	3	0.24	0.00096
+CC	GO:0030018	Z disc	80	10	3.76	0.00406
+CC	GO:0036375	Kibra-Ex-Mer complex	3	2	0.14	0.00642
+CC	GO:0005608	laminin-3 complex	3	2	0.14	0.00642
+CC	GO:0042383	sarcolemma	48	7	2.26	0.00642
+CC	GO:0009897	external side of plasma membrane	49	8	2.31	0.00658
+CC	GO:0030175	filopodium	60	8	2.82	0.01133
+CC	GO:0098595	perivitelline space	4	2	0.19	0.01243
+CC	GO:0005606	laminin-1 complex	4	2	0.19	0.01243
+CC	GO:1990851	Wnt-Frizzled-LRP5/6 complex	4	2	0.19	0.01243
+CC	GO:0001939	female pronucleus	4	2	0.19	0.01243
+CC	GO:0044224	juxtaparanode region of axon	4	2	0.19	0.01243
+CC	GO:0005902	microvillus	43	7	2.02	0.01762
+CC	GO:0005919	pleated septate junction	5	2	0.24	0.02008
+CC	GO:0008091	spectrin	5	2	0.24	0.02008
+CC	GO:0098592	cytoplasmic side of apical plasma membra...	13	3	0.61	0.02076
+CC	GO:0032391	photoreceptor connecting cilium	24	4	1.13	0.02425
+CC	GO:0005915	zonula adherens	14	3	0.66	0.02552
+CC	GO:1903561	extracellular vesicle	65	7	3.06	0.02882
+CC	GO:0034274	Atg12-Atg5-Atg16 complex	6	2	0.28	0.02919
+CC	GO:0043204	perikaryon	64	7	3.01	0.02981
+CC	GO:0097060	synaptic membrane	124	12	5.83	0.02989
+CC	GO:0030669	clathrin-coated endocytic vesicle membra...	15	3	0.71	0.03082
+CC	GO:0043235	receptor complex	83	8	3.91	0.03429
+CC	GO:0005782	peroxisomal matrix	39	5	1.83	0.03465

@@ -1,0 +1,181 @@
+ontology	GO.ID	Term	Annotated	Significant	Expected	weight01_fisher	direction
+BP	GO:0010383	cell wall polysaccharide metabolic proce...	2	1	0	0.0018	up
+BP	GO:0000053	argininosuccinate metabolic process	2	1	0	0.0018	up
+BP	GO:0071400	cellular response to oleic acid	2	1	0	0.0018	up
+BP	GO:0010046	response to mycotoxin	3	1	0	0.0026	up
+BP	GO:0044245	polysaccharide digestion	3	1	0	0.0026	up
+BP	GO:0006526	L-arginine biosynthetic process	3	1	0	0.0026	up
+BP	GO:0071499	cellular response to laminar fluid shear...	4	1	0	0.0035	up
+BP	GO:0071418	cellular response to amine stimulus	4	1	0	0.0035	up
+BP	GO:0060539	diaphragm development	5	1	0	0.0044	up
+BP	GO:0000052	citrulline metabolic process	6	1	0.01	0.0053	up
+BP	GO:0000050	urea cycle	7	1	0.01	0.0062	up
+BP	GO:0006531	aspartate metabolic process	8	1	0.01	0.0071	up
+BP	GO:0032722	positive regulation of chemokine product...	11	1	0.01	0.0097	up
+BP	GO:0034349	glial cell apoptotic process	11	1	0.01	0.0097	up
+BP	GO:0071377	cellular response to glucagon stimulus	13	1	0.01	0.0114	up
+BP	GO:0018990	ecdysis, chitin-based cuticle	16	1	0.01	0.0141	up
+BP	GO:0006953	acute-phase response	18	1	0.02	0.0158	up
+BP	GO:0071549	cellular response to dexamethasone stimu...	19	1	0.02	0.0167	up
+BP	GO:0002532	production of molecular mediator involve...	19	1	0.02	0.0167	up
+BP	GO:0006309	apoptotic DNA fragmentation	19	1	0.02	0.0167	up
+BP	GO:0045429	positive regulation of nitric oxide bios...	20	1	0.02	0.0175	up
+BP	GO:0006032	chitin catabolic process	21	1	0.02	0.0184	up
+BP	GO:1903428	positive regulation of reactive oxygen s...	26	1	0.02	0.0228	up
+BP	GO:0071320	cellular response to cAMP	26	1	0.02	0.0228	up
+BP	GO:0071242	cellular response to ammonium ion	28	1	0.02	0.0245	up
+BP	GO:0002028	regulation of sodium ion transport	29	1	0.03	0.0254	up
+BP	GO:1903038	negative regulation of leukocyte cell-ce...	29	1	0.03	0.0254	up
+BP	GO:0010043	response to zinc ion	30	1	0.03	0.0262	up
+BP	GO:0060416	response to growth hormone	31	1	0.03	0.0271	up
+BP	GO:0007494	midgut development	32	1	0.03	0.0280	up
+MF	GO:0004055	argininosuccinate synthase activity	1	1	0	0.00068	up
+MF	GO:0015643	toxic substance binding	2	1	0	0.00136	up
+MF	GO:0003796	lysozyme activity	4	1	0	0.00271	up
+MF	GO:0017080	sodium channel regulator activity	8	1	0.01	0.00542	up
+MF	GO:0004568	chitinase activity	19	1	0.01	0.01283	up
+MF	GO:0008061	chitin binding	26	1	0.02	0.01752	up
+MF	GO:0016597	amino acid binding	31	1	0.02	0.02087	up
+MF	GO:0004252	serine-type endopeptidase activity	56	1	0.04	0.03746	up
+MF	GO:0030246	carbohydrate binding	62	1	0.04	0.04141	up
+MF	GO:0031406	carboxylic acid binding	88	1	0.06	0.05838	up
+MF	GO:0019900	kinase binding	408	1	0.28	0.24939	up
+MF	GO:0042802	identical protein binding	842	1	0.57	0.46013	up
+MF	GO:0004553	hydrolase activity, hydrolyzing O-glycos...	63	1	0.04	1.00000	up
+MF	GO:0140096	catalytic activity, acting on a protein	983	1	0.67	1.00000	up
+MF	GO:0003824	catalytic activity	2749	3	1.86	1.00000	up
+MF	GO:0097367	carbohydrate derivative binding	441	1	0.3	1.00000	up
+MF	GO:0099106	ion channel regulator activity	44	1	0.03	1.00000	up
+MF	GO:0016247	channel regulator activity	49	1	0.03	1.00000	up
+MF	GO:0003674	molecular_function	5897	4	4	1.00000	up
+MF	GO:0016874	ligase activity	122	1	0.08	1.00000	up
+MF	GO:0017171	serine hydrolase activity	69	1	0.05	1.00000	up
+MF	GO:0016798	hydrolase activity, acting on glycosyl b...	73	1	0.05	1.00000	up
+MF	GO:0141108	transporter regulator activity	49	1	0.03	1.00000	up
+MF	GO:0016879	ligase activity, forming carbon-nitrogen...	38	1	0.03	1.00000	up
+MF	GO:0061783	peptidoglycan muralytic activity	5	1	0	1.00000	up
+MF	GO:0019899	enzyme binding	1192	1	0.81	1.00000	up
+MF	GO:0043167	ion binding	1033	1	0.7	1.00000	up
+MF	GO:0016787	hydrolase activity	1148	2	0.78	1.00000	up
+MF	GO:0043168	anion binding	622	1	0.42	1.00000	up
+MF	GO:0098772	molecular function regulator activity	570	1	0.39	1.00000	up
+CC	GO:0070852	cell body fiber	3	1	0	0.0018	up
+CC	GO:0005615	extracellular space	352	2	0.22	0.0162	up
+CC	GO:0043204	perikaryon	59	1	0.04	0.0357	up
+CC	GO:0005741	mitochondrial outer membrane	89	1	0.05	0.0535	up
+CC	GO:0043209	myelin sheath	111	1	0.07	0.0663	up
+CC	GO:0005764	lysosome	234	1	0.14	0.1359	up
+CC	GO:0005737	cytoplasm	4758	3	2.92	0.3546	up
+CC	GO:0005783	endoplasmic reticulum	779	1	0.48	0.3987	up
+CC	GO:0016020	membrane	2698	2	1.65	0.5677	up
+CC	GO:0005829	cytosol	2343	1	1.44	0.8313	up
+CC	GO:0005634	nucleus	3162	1	1.94	0.9295	up
+CC	GO:0043005	neuron projection	667	1	0.41	1.0000	up
+CC	GO:0012505	endomembrane system	1812	1	1.11	1.0000	up
+CC	GO:0005622	intracellular anatomical structure	5834	3	3.58	1.0000	up
+CC	GO:0031966	mitochondrial membrane	413	1	0.25	1.0000	up
+CC	GO:0019867	outer membrane	108	1	0.07	1.0000	up
+CC	GO:0031967	organelle envelope	711	1	0.44	1.0000	up
+CC	GO:0031968	organelle outer membrane	108	1	0.07	1.0000	up
+CC	GO:0044297	cell body	417	1	0.26	1.0000	up
+CC	GO:0000323	lytic vacuole	234	1	0.14	1.0000	up
+CC	GO:0042995	cell projection	906	1	0.56	1.0000	up
+CC	GO:0120025	plasma membrane bounded cell projection	896	1	0.55	1.0000	up
+CC	GO:0098588	bounding membrane of organelle	754	1	0.46	1.0000	up
+CC	GO:0031090	organelle membrane	1464	1	0.9	1.0000	up
+CC	GO:0005739	mitochondrion	944	1	0.58	1.0000	up
+CC	GO:0043231	intracellular membrane-bounded organelle	4877	1	2.99	1.0000	up
+CC	GO:0043226	organelle	5266	1	3.23	1.0000	up
+CC	GO:0043227	membrane-bounded organelle	4968	1	3.05	1.0000	up
+CC	GO:0110165	cellular anatomical structure	6514	4	3.99	1.0000	up
+CC	GO:0043229	intracellular organelle	5208	1	3.19	1.0000	up
+BP	GO:1901318	negative regulation of flagellated sperm...	4	1	0	0.0024	down
+BP	GO:1903625	negative regulation of DNA catabolic pro...	4	1	0	0.0024	down
+BP	GO:1903611	negative regulation of calcium-dependent...	4	1	0	0.0024	down
+BP	GO:0051754	meiotic sister chromatid cohesion, centr...	4	1	0	0.0024	down
+BP	GO:1901671	positive regulation of superoxide dismut...	5	1	0	0.0029	down
+BP	GO:1904833	positive regulation of removal of supero...	5	1	0	0.0029	down
+BP	GO:1901896	positive regulation of ATPase-coupled ca...	6	1	0	0.0035	down
+BP	GO:0045019	negative regulation of nitric oxide bios...	6	1	0	0.0035	down
+BP	GO:0051344	negative regulation of cyclic-nucleotide...	6	1	0	0.0035	down
+BP	GO:1903011	negative regulation of bone development	7	1	0	0.0041	down
+BP	GO:0019853	L-ascorbic acid biosynthetic process	7	1	0	0.0041	down
+BP	GO:1901033	positive regulation of response to react...	7	1	0	0.0041	down
+BP	GO:1900409	positive regulation of cellular response...	11	1	0.01	0.0065	down
+BP	GO:0016201	synaptic target inhibition	12	1	0.01	0.0071	down
+BP	GO:0045723	positive regulation of fatty acid biosyn...	14	1	0.01	0.0082	down
+BP	GO:0045144	meiotic sister chromatid segregation	15	1	0.01	0.0088	down
+BP	GO:1903427	negative regulation of reactive oxygen s...	16	1	0.01	0.0094	down
+BP	GO:0010922	positive regulation of phosphatase activ...	17	1	0.01	0.0100	down
+BP	GO:0010867	positive regulation of triglyceride bios...	18	1	0.01	0.0106	down
+BP	GO:2000279	negative regulation of DNA biosynthetic ...	22	1	0.01	0.0129	down
+BP	GO:0060395	SMAD protein signal transduction	27	1	0.02	0.0158	down
+BP	GO:0034260	negative regulation of GTPase activity	28	1	0.02	0.0164	down
+BP	GO:0010907	positive regulation of glucose metabolic...	31	1	0.02	0.0181	down
+BP	GO:1904427	positive regulation of calcium ion trans...	31	1	0.02	0.0181	down
+BP	GO:0097421	liver regeneration	32	1	0.02	0.0187	down
+BP	GO:0050848	regulation of calcium-mediated signaling	42	1	0.02	0.0245	down
+BP	GO:0010923	negative regulation of phosphatase activ...	50	1	0.03	0.0291	down
+BP	GO:0050680	negative regulation of epithelial cell p...	58	1	0.03	0.0337	down
+BP	GO:0097237	cellular response to toxic substance	141	2	0.08	0.0383	down
+BP	GO:0030162	regulation of proteolysis	368	2	0.22	0.0484	down
+MF	GO:0004341	gluconolactonase activity	4	1	0	0.0014	down
+MF	GO:0005509	calcium ion binding	105	1	0.04	0.0353	down
+MF	GO:0031625	ubiquitin protein ligase binding	186	1	0.06	0.0621	down
+MF	GO:0008270	zinc ion binding	268	1	0.09	0.0888	down
+MF	GO:0003674	molecular_function	5897	2	2	1.0000	down
+MF	GO:0005488	binding	4257	2	1.44	1.0000	down
+MF	GO:0044389	ubiquitin-like protein ligase binding	194	1	0.07	1.0000	down
+MF	GO:0046872	metal ion binding	524	1	0.18	1.0000	down
+MF	GO:0052689	carboxylic ester hydrolase activity	67	1	0.02	1.0000	down
+MF	GO:0019899	enzyme binding	1192	1	0.4	1.0000	down
+MF	GO:0016787	hydrolase activity	1148	1	0.39	1.0000	down
+MF	GO:0005515	protein binding	3172	1	1.08	1.0000	down
+MF	GO:0016788	hydrolase activity, acting on ester bond...	378	1	0.13	1.0000	down
+MF	GO:0043167	ion binding	1033	1	0.35	1.0000	down
+MF	GO:0003824	catalytic activity	2749	1	0.93	1.0000	down
+MF	GO:0036094	small molecule binding	2222	1	0.75	1.0000	down
+MF	GO:0043169	cation binding	553	1	0.19	1.0000	down
+MF	GO:0046914	transition metal ion binding	349	1	0.12	1.0000	down
+MF	GO:0000009	alpha-1,6-mannosyltransferase activity	1	0	0	1.0000	down
+MF	GO:0000014	single-stranded DNA endodeoxyribonucleas...	6	0	0	1.0000	down
+MF	GO:0000016	lactase activity	2	0	0	1.0000	down
+MF	GO:0000026	alpha-1,2-mannosyltransferase activity	3	0	0	1.0000	down
+MF	GO:0000030	mannosyltransferase activity	16	0	0.01	1.0000	down
+MF	GO:0000033	alpha-1,3-mannosyltransferase activity	3	0	0	1.0000	down
+MF	GO:0000035	acyl binding	1	0	0	1.0000	down
+MF	GO:0000036	acyl carrier activity	1	0	0	1.0000	down
+MF	GO:0000049	tRNA binding	39	0	0.01	1.0000	down
+MF	GO:0000062	fatty-acyl-CoA binding	15	0	0.01	1.0000	down
+MF	GO:0000064	L-ornithine transmembrane transporter ac...	5	0	0	1.0000	down
+MF	GO:0000095	S-adenosyl-L-methionine transmembrane tr...	1	0	0	1.0000	down
+CC	GO:0005616	larval serum protein complex	2	1	0	0.0012	down
+CC	GO:0019005	SCF ubiquitin ligase complex	53	1	0.03	0.0321	down
+CC	GO:0000775	chromosome, centromeric region	122	1	0.07	0.0727	down
+CC	GO:0005576	extracellular region	705	2	0.43	0.1620	down
+CC	GO:0005634	nucleus	3162	2	1.94	0.5596	down
+CC	GO:0005654	nucleoplasm	1796	1	1.1	0.7242	down
+CC	GO:0005829	cytosol	2343	1	1.44	0.8313	down
+CC	GO:0005737	cytoplasm	4758	2	2.92	0.9246	down
+CC	GO:0043233	organelle lumen	2597	1	1.59	1.0000	down
+CC	GO:0005615	extracellular space	352	1	0.22	1.0000	down
+CC	GO:0032991	protein-containing complex	2779	2	1.7	1.0000	down
+CC	GO:0098687	chromosomal region	244	1	0.15	1.0000	down
+CC	GO:1990234	transferase complex	571	1	0.35	1.0000	down
+CC	GO:0031981	nuclear lumen	2105	1	1.29	1.0000	down
+CC	GO:0005694	chromosome	704	1	0.43	1.0000	down
+CC	GO:0070013	intracellular organelle lumen	2593	1	1.59	1.0000	down
+CC	GO:0140535	intracellular protein-containing complex	635	1	0.39	1.0000	down
+CC	GO:1902494	catalytic complex	1125	1	0.69	1.0000	down
+CC	GO:0005622	intracellular anatomical structure	5834	3	3.58	1.0000	down
+CC	GO:0031461	cullin-RING ubiquitin ligase complex	111	1	0.07	1.0000	down
+CC	GO:0110165	cellular anatomical structure	6514	4	3.99	1.0000	down
+CC	GO:0043226	organelle	5266	3	3.23	1.0000	down
+CC	GO:0043227	membrane-bounded organelle	4968	2	3.05	1.0000	down
+CC	GO:0043228	membraneless organelle	2299	1	1.41	1.0000	down
+CC	GO:0043229	intracellular organelle	5208	3	3.19	1.0000	down
+CC	GO:0005575	cellular_component	6525	4	4	1.0000	down
+CC	GO:0000151	ubiquitin ligase complex	181	1	0.11	1.0000	down
+CC	GO:0031974	membrane-enclosed lumen	2597	1	1.59	1.0000	down
+CC	GO:0043231	intracellular membrane-bounded organelle	4877	2	2.99	1.0000	down
+CC	GO:0043232	intracellular membraneless organelle	2299	1	1.41	1.0000	down

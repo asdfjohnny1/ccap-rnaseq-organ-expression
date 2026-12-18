@@ -1,0 +1,181 @@
+ontology	GO.ID	Term	Annotated	Significant	Expected	weight01_fisher	direction
+BP	GO:0035641	locomotory exploration behavior	7	1	0	0.002	up
+BP	GO:0019991	septate junction assembly	39	1	0.01	0.011	up
+BP	GO:0008063	Toll signaling pathway	51	1	0.01	0.015	up
+BP	GO:0021549	cerebellum development	56	1	0.02	0.016	up
+BP	GO:0032355	response to estradiol	79	1	0.02	0.023	up
+BP	GO:0010977	negative regulation of neuron projection...	91	1	0.03	0.026	up
+BP	GO:0008038	neuron recognition	113	1	0.03	0.033	up
+BP	GO:0045665	negative regulation of neuron differenti...	132	1	0.04	0.038	up
+BP	GO:0050768	negative regulation of neurogenesis	193	1	0.06	0.055	up
+BP	GO:0050808	synapse organization	349	1	0.1	0.099	up
+BP	GO:0007155	cell adhesion	417	1	0.12	0.118	up
+BP	GO:0009725	response to hormone	571	1	0.17	0.160	up
+BP	GO:0032501	multicellular organismal process	3981	1	1.16	1.000	up
+BP	GO:0032502	developmental process	3576	1	1.04	1.000	up
+BP	GO:0030154	cell differentiation	2341	1	0.68	1.000	up
+BP	GO:0035640	exploration behavior	15	1	0	1.000	up
+BP	GO:0007399	nervous system development	1594	1	0.46	1.000	up
+BP	GO:0007626	locomotory behavior	271	1	0.08	1.000	up
+BP	GO:0007417	central nervous system development	593	1	0.17	1.000	up
+BP	GO:0050793	regulation of developmental process	1402	1	0.41	1.000	up
+BP	GO:0060284	regulation of cell development	767	1	0.22	1.000	up
+BP	GO:0031344	regulation of cell projection organizati...	468	1	0.14	1.000	up
+BP	GO:0050794	regulation of cellular process	4233	2	1.23	1.000	up
+BP	GO:0031345	negative regulation of cell projection o...	111	1	0.03	1.000	up
+BP	GO:2000026	regulation of multicellular organismal d...	1144	1	0.33	1.000	up
+BP	GO:0022607	cellular component assembly	1810	1	0.53	1.000	up
+BP	GO:0045664	regulation of neuron differentiation	457	1	0.13	1.000	up
+BP	GO:0044085	cellular component biogenesis	2000	1	0.58	1.000	up
+BP	GO:0048869	cellular developmental process	2392	1	0.7	1.000	up
+BP	GO:0048731	system development	2528	1	0.74	1.000	up
+MF	GO:0005121	Toll binding	8	1	0	0.0013	up
+MF	GO:0003674	molecular_function	5964	1	1	1.0000	up
+MF	GO:0005488	binding	4319	1	0.72	1.0000	up
+MF	GO:0005102	signaling receptor binding	532	1	0.09	1.0000	up
+MF	GO:0005515	protein binding	3221	1	0.54	1.0000	up
+MF	GO:0000009	alpha-1,6-mannosyltransferase activity	1	0	0	1.0000	up
+MF	GO:0000014	single-stranded DNA endodeoxyribonucleas...	6	0	0	1.0000	up
+MF	GO:0000016	lactase activity	1	0	0	1.0000	up
+MF	GO:0000026	alpha-1,2-mannosyltransferase activity	3	0	0	1.0000	up
+MF	GO:0000030	mannosyltransferase activity	16	0	0	1.0000	up
+MF	GO:0000033	alpha-1,3-mannosyltransferase activity	3	0	0	1.0000	up
+MF	GO:0000035	acyl binding	1	0	0	1.0000	up
+MF	GO:0000036	acyl carrier activity	1	0	0	1.0000	up
+MF	GO:0000049	tRNA binding	39	0	0.01	1.0000	up
+MF	GO:0000062	fatty-acyl-CoA binding	15	0	0	1.0000	up
+MF	GO:0000064	L-ornithine transmembrane transporter ac...	4	0	0	1.0000	up
+MF	GO:0000095	S-adenosyl-L-methionine transmembrane tr...	1	0	0	1.0000	up
+MF	GO:0000099	sulfur amino acid transmembrane transpor...	2	0	0	1.0000	up
+MF	GO:0000104	succinate dehydrogenase activity	6	0	0	1.0000	up
+MF	GO:0000146	microfilament motor activity	12	0	0	1.0000	up
+MF	GO:0000149	SNARE binding	62	0	0.01	1.0000	up
+MF	GO:0000150	DNA strand exchange activity	6	0	0	1.0000	up
+MF	GO:0000166	nucleotide binding	412	0	0.07	1.0000	up
+MF	GO:0000171	ribonuclease MRP activity	2	0	0	1.0000	up
+MF	GO:0000175	3'-5'-RNA exonuclease activity	23	0	0	1.0000	up
+MF	GO:0000179	rRNA (adenine-N6,N6-)-dimethyltransferas...	3	0	0	1.0000	up
+MF	GO:0000182	rDNA binding	7	0	0	1.0000	up
+MF	GO:0000213	tRNA-intron lyase activity	2	0	0	1.0000	up
+MF	GO:0000215	tRNA 2'-phosphotransferase activity	2	0	0	1.0000	up
+MF	GO:0000217	DNA secondary structure binding	23	0	0	1.0000	up
+CC	GO:0060076	excitatory synapse	10	1	0	0.003	up
+CC	GO:0005918	septate junction	38	1	0.01	0.012	up
+CC	GO:0009986	cell surface	186	1	0.06	0.056	up
+CC	GO:0005576	extracellular region	689	2	0.21	0.057	up
+CC	GO:0005615	extracellular space	332	1	0.1	0.098	up
+CC	GO:0048471	perinuclear region of cytoplasm	389	1	0.12	0.115	up
+CC	GO:0030424	axon	409	1	0.12	0.120	up
+CC	GO:0005886	plasma membrane	1512	1	0.46	0.406	up
+CC	GO:0005829	cytosol	2351	1	0.71	0.586	up
+CC	GO:0043296	apical junction complex	90	1	0.03	1.000	up
+CC	GO:0005622	intracellular anatomical structure	5883	1	1.79	1.000	up
+CC	GO:0005911	cell-cell junction	271	1	0.08	1.000	up
+CC	GO:0120025	plasma membrane bounded cell projection	935	1	0.28	1.000	up
+CC	GO:0043005	neuron projection	687	1	0.21	1.000	up
+CC	GO:0110165	cellular anatomical structure	6578	2	2	1.000	up
+CC	GO:0070160	tight junction	67	1	0.02	1.000	up
+CC	GO:0070161	anchoring junction	272	1	0.08	1.000	up
+CC	GO:0005737	cytoplasm	4796	1	1.46	1.000	up
+CC	GO:0030054	cell junction	713	1	0.22	1.000	up
+CC	GO:0042995	cell projection	945	1	0.29	1.000	up
+CC	GO:0045202	synapse	483	1	0.15	1.000	up
+CC	GO:0071944	cell periphery	1686	1	0.51	1.000	up
+CC	GO:0005575	cellular_component	6589	2	2	1.000	up
+CC	GO:0016020	membrane	2744	1	0.83	1.000	up
+CC	GO:0000109	nucleotide-excision repair complex	6	0	0	1.000	up
+CC	GO:0000110	nucleotide-excision repair factor 1 comp...	3	0	0	1.000	up
+CC	GO:0000111	nucleotide-excision repair factor 2 comp...	1	0	0	1.000	up
+CC	GO:0000118	histone deacetylase complex	38	0	0.01	1.000	up
+CC	GO:0000120	RNA polymerase I transcription regulator...	3	0	0	1.000	up
+CC	GO:0000123	histone acetyltransferase complex	77	0	0.02	1.000	up
+BP	GO:0045337	farnesyl diphosphate biosynthetic proces...	5	2	0.01	3.9e-05	down
+BP	GO:0061051	positive regulation of cell growth invol...	7	2	0.01	8.1e-05	down
+BP	GO:0008354	germ cell migration	51	3	0.1	0.00013	down
+BP	GO:0045542	positive regulation of cholesterol biosy...	10	2	0.02	0.00017	down
+BP	GO:2000727	positive regulation of cardiac muscle ce...	14	2	0.03	0.00035	down
+BP	GO:0055025	positive regulation of cardiac muscle ti...	25	2	0.05	0.00113	down
+BP	GO:0045167	asymmetric protein localization involved...	30	2	0.06	0.00163	down
+BP	GO:0022412	cellular process involved in reproductio...	959	5	1.96	0.00239	down
+BP	GO:0006542	glutamine biosynthetic process	2	1	0	0.00408	down
+BP	GO:0034499	late endosome to Golgi transport	2	1	0	0.00408	down
+BP	GO:0002281	macrophage activation involved in immune...	2	1	0	0.00408	down
+BP	GO:2000228	positive regulation of pancreatic A cell...	2	1	0	0.00408	down
+BP	GO:0045019	negative regulation of nitric oxide bios...	4	1	0.01	0.00814	down
+BP	GO:0006651	diacylglycerol biosynthetic process	4	1	0.01	0.00814	down
+BP	GO:0010753	positive regulation of cGMP-mediated sig...	4	1	0.01	0.00814	down
+BP	GO:1990502	dense core granule maturation	5	1	0.01	0.01017	down
+BP	GO:0042381	hemolymph coagulation	5	1	0.01	0.01017	down
+BP	GO:0055116	entry into reproductive diapause	6	1	0.01	0.01219	down
+BP	GO:0030162	regulation of proteolysis	373	3	0.76	0.01310	down
+BP	GO:0006538	L-glutamate catabolic process	7	1	0.01	0.01420	down
+BP	GO:0090200	positive regulation of release of cytoch...	8	1	0.02	0.01622	down
+BP	GO:0007402	ganglion mother cell fate determination	8	1	0.02	0.01622	down
+BP	GO:0030299	intestinal cholesterol absorption	8	1	0.02	0.01622	down
+BP	GO:0035721	intraciliary retrograde transport	9	1	0.02	0.01823	down
+BP	GO:0006670	sphingosine metabolic process	10	1	0.02	0.02023	down
+BP	GO:2000252	negative regulation of feeding behavior	10	1	0.02	0.02023	down
+BP	GO:0016266	protein O-linked glycosylation via N-ace...	11	1	0.02	0.02224	down
+BP	GO:0009642	response to light intensity	13	1	0.03	0.02623	down
+BP	GO:1903427	negative regulation of reactive oxygen s...	13	1	0.03	0.02623	down
+BP	GO:0002223	stimulatory C-type lectin receptor signa...	14	1	0.03	0.02822	down
+MF	GO:0004337	(2E,6E)-farnesyl diphosphate synthase ac...	5	2	0.01	5.1e-05	down
+MF	GO:0004161	dimethylallyltranstransferase activity	5	2	0.01	5.1e-05	down
+MF	GO:0005201	extracellular matrix structural constitu...	22	2	0.05	0.0012	down
+MF	GO:0005184	neuropeptide hormone activity	3	1	0.01	0.0070	down
+MF	GO:0004356	glutamine synthetase activity	3	1	0.01	0.0070	down
+MF	GO:0042392	sphingosine-1-phosphate phosphatase acti...	4	1	0.01	0.0094	down
+MF	GO:0046790	virion binding	4	1	0.01	0.0094	down
+MF	GO:0008195	phosphatidate phosphatase activity	7	1	0.02	0.0163	down
+MF	GO:0005158	insulin receptor binding	21	1	0.05	0.0482	down
+MF	GO:0005112	Notch binding	22	1	0.05	0.0505	down
+MF	GO:0015171	amino acid transmembrane transporter act...	49	1	0.12	0.1092	down
+MF	GO:0017022	myosin binding	67	1	0.16	0.1464	down
+MF	GO:0046943	carboxylic acid transmembrane transporte...	88	1	0.21	0.1881	down
+MF	GO:0005096	GTPase activator activity	100	1	0.23	0.2110	down
+MF	GO:0035091	phosphatidylinositol binding	110	1	0.26	0.2297	down
+MF	GO:0008509	monoatomic anion transmembrane transport...	148	1	0.35	0.2969	down
+MF	GO:0003779	actin binding	171	1	0.4	0.3348	down
+MF	GO:0031625	ubiquitin protein ligase binding	185	1	0.43	0.3570	down
+MF	GO:0031267	small GTPase binding	265	1	0.62	0.4711	down
+MF	GO:0015318	inorganic molecular entity transmembrane...	383	1	0.9	0.6056	down
+MF	GO:0042803	protein homodimerization activity	459	1	1.08	0.6745	down
+MF	GO:0044877	protein-containing complex binding	583	1	1.37	0.7635	down
+MF	GO:0043168	anion binding	634	1	1.49	0.7931	down
+MF	GO:0030695	GTPase regulator activity	207	1	0.49	1.0000	down
+MF	GO:0005488	binding	4319	8	10.14	1.0000	down
+MF	GO:0005102	signaling receptor binding	532	3	1.25	1.0000	down
+MF	GO:0016211	ammonia ligase activity	3	1	0.01	1.0000	down
+MF	GO:0060589	nucleoside-triphosphatase regulator acti...	233	1	0.55	1.0000	down
+MF	GO:0005515	protein binding	3221	7	7.56	1.0000	down
+MF	GO:0016791	phosphatase activity	148	1	0.35	1.0000	down
+CC	GO:0070701	mucus layer	1	1	0	0.0023	down
+CC	GO:0030991	intraciliary transport particle A	5	1	0.01	0.0113	down
+CC	GO:0005777	peroxisome	106	2	0.24	0.0235	down
+CC	GO:0045180	basal cortex	14	1	0.03	0.0314	down
+CC	GO:0042600	egg chorion	16	1	0.04	0.0358	down
+CC	GO:0005615	extracellular space	332	3	0.76	0.0367	down
+CC	GO:0005796	Golgi lumen	17	1	0.04	0.0380	down
+CC	GO:0000138	Golgi trans cisterna	19	1	0.04	0.0424	down
+CC	GO:0005797	Golgi medial cisterna	22	1	0.05	0.0490	down
+CC	GO:0042470	melanosome	23	1	0.05	0.0512	down
+CC	GO:0016324	apical plasma membrane	173	2	0.39	0.0575	down
+CC	GO:0097542	ciliary tip	26	1	0.06	0.0576	down
+CC	GO:0031901	early endosome membrane	47	1	0.11	0.1019	down
+CC	GO:0019005	SCF ubiquitin ligase complex	51	1	0.12	0.1101	down
+CC	GO:0045179	apical cortex	52	1	0.12	0.1122	down
+CC	GO:0005930	axoneme	52	1	0.12	0.1122	down
+CC	GO:0005813	centrosome	279	2	0.64	0.1307	down
+CC	GO:0036064	ciliary basal body	66	1	0.15	0.1403	down
+CC	GO:0097730	non-motile cilium	75	1	0.17	0.1579	down
+CC	GO:0005759	mitochondrial matrix	324	2	0.74	0.1664	down
+CC	GO:0031012	extracellular matrix	102	1	0.23	0.2089	down
+CC	GO:0016323	basolateral plasma membrane	115	1	0.26	0.2323	down
+CC	GO:0005769	early endosome	178	2	0.41	0.2468	down
+CC	GO:0005774	vacuolar membrane	155	1	0.35	0.3006	down
+CC	GO:0030659	cytoplasmic vesicle membrane	390	2	0.89	0.3919	down
+CC	GO:0005576	extracellular region	689	4	1.57	0.5062	down
+CC	GO:0005886	plasma membrane	1512	4	3.44	0.6759	down
+CC	GO:0005737	cytoplasm	4796	10	10.92	0.7976	down
+CC	GO:0005654	nucleoplasm	1813	3	4.13	0.8255	down
+CC	GO:0005829	cytosol	2351	3	5.35	0.9447	down

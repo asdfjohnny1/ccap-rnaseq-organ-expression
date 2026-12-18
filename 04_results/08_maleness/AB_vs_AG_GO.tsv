@@ -1,0 +1,181 @@
+ontology	GO.ID	Term	Annotated	Significant	Expected	weight01_fisher	direction
+BP	GO:0040003	chitin-based cuticle development	127	70	23.48	1.4e-21	up
+BP	GO:0006508	proteolysis	924	193	170.86	8.5e-17	up
+BP	GO:0050830	defense response to Gram-positive bacter...	104	57	19.23	5.9e-16	up
+BP	GO:0019367	fatty acid elongation, saturated fatty a...	15	13	2.77	2.0e-08	up
+BP	GO:0034625	fatty acid elongation, monounsaturated f...	15	13	2.77	2.0e-08	up
+BP	GO:0034626	fatty acid elongation, polyunsaturated f...	15	13	2.77	2.0e-08	up
+BP	GO:0042761	very long-chain fatty acid biosynthetic ...	18	14	3.33	7.5e-08	up
+BP	GO:0048067	cuticle pigmentation	43	15	7.95	8.5e-08	up
+BP	GO:0007218	neuropeptide signaling pathway	60	29	11.09	3.3e-07	up
+BP	GO:0042381	hemolymph coagulation	10	9	1.85	2.1e-06	up
+BP	GO:0007623	circadian rhythm	232	59	42.9	2.3e-06	up
+BP	GO:0045752	positive regulation of Toll signaling pa...	17	12	3.14	3.8e-06	up
+BP	GO:0042438	melanin biosynthetic process	23	15	4.25	5.4e-06	up
+BP	GO:0072675	osteoclast fusion	7	7	1.29	7.3e-06	up
+BP	GO:0006032	chitin catabolic process	24	14	4.44	1.6e-05	up
+BP	GO:0045214	sarcomere organization	62	29	11.46	1.8e-05	up
+BP	GO:0007498	mesoderm development	183	54	33.84	2.6e-05	up
+BP	GO:0048703	embryonic viscerocranium morphogenesis	17	11	3.14	3.4e-05	up
+BP	GO:0016042	lipid catabolic process	212	72	39.2	3.7e-05	up
+BP	GO:0002221	pattern recognition receptor signaling p...	101	23	18.68	4.0e-05	up
+BP	GO:0030148	sphingolipid biosynthetic process	68	25	12.57	4.0e-05	up
+BP	GO:0035007	regulation of melanization defense respo...	15	12	2.77	4.2e-05	up
+BP	GO:0035336	long-chain fatty-acyl-CoA metabolic proc...	25	15	4.62	5.4e-05	up
+BP	GO:0010025	wax biosynthetic process	11	8	2.03	0.00013	up
+BP	GO:0001822	kidney development	159	37	29.4	0.00020	up
+BP	GO:0051384	response to glucocorticoid	117	46	21.63	0.00023	up
+BP	GO:0007402	ganglion mother cell fate determination	7	6	1.29	0.00023	up
+BP	GO:0010839	negative regulation of keratinocyte prol...	12	8	2.22	0.00033	up
+BP	GO:0051591	response to cAMP	66	23	12.2	0.00050	up
+BP	GO:0009150	purine ribonucleotide metabolic process	376	61	69.53	0.00052	up
+MF	GO:0004252	serine-type endopeptidase activity	113	70	20.6	3.2e-25	up
+MF	GO:0008010	structural constituent of chitin-based l...	58	44	10.57	1.1e-21	up
+MF	GO:0008061	chitin binding	40	24	7.29	4.6e-09	up
+MF	GO:0009922	fatty acid elongase activity	15	13	2.73	1.7e-08	up
+MF	GO:0042834	peptidoglycan binding	18	14	3.28	6.2e-08	up
+MF	GO:0004312	fatty acid synthase activity	18	14	3.28	6.2e-08	up
+MF	GO:0008307	structural constituent of muscle	31	19	5.65	1.2e-07	up
+MF	GO:0001530	lipopolysaccharide binding	14	11	2.55	1.5e-06	up
+MF	GO:0008188	neuropeptide receptor activity	38	21	6.93	1.4e-05	up
+MF	GO:0004568	chitinase activity	25	14	4.56	2.5e-05	up
+MF	GO:0008084	imaginal disc growth factor receptor bin...	6	6	1.09	3.6e-05	up
+MF	GO:0004867	serine-type endopeptidase inhibitor acti...	15	10	2.73	4.8e-05	up
+MF	GO:0050431	transforming growth factor beta binding	15	10	2.73	4.8e-05	up
+MF	GO:0080019	alcohol-forming very long-chain fatty ac...	11	8	2.01	0.00012	up
+MF	GO:0038187	pattern recognition receptor activity	13	11	2.37	0.00020	up
+MF	GO:0004181	metallocarboxypeptidase activity	17	10	3.1	0.00022	up
+MF	GO:0047617	fatty acyl-CoA hydrolase activity	23	12	4.19	0.00024	up
+MF	GO:0022839	monoatomic ion-gated channel activity	110	38	20.05	0.00025	up
+MF	GO:0016298	lipase activity	66	23	12.03	0.00036	up
+MF	GO:0015277	kainate selective glutamate receptor act...	10	7	1.82	0.00047	up
+MF	GO:0005509	calcium ion binding	131	39	23.88	0.00079	up
+MF	GO:0005542	folic acid binding	6	5	1.09	0.00102	up
+MF	GO:0016019	peptidoglycan immune receptor activity	6	5	1.09	0.00102	up
+MF	GO:0097493	structural molecule activity conferring ...	5	5	0.91	0.00110	up
+MF	GO:0004768	stearoyl-CoA 9-desaturase activity	4	4	0.73	0.00110	up
+MF	GO:0005124	scavenger receptor binding	4	4	0.73	0.00110	up
+MF	GO:0001872	(1->3)-beta-D-glucan binding	4	4	0.73	0.00110	up
+MF	GO:0008745	N-acetylmuramoyl-L-alanine amidase activ...	4	4	0.73	0.00110	up
+MF	GO:0043395	heparan sulfate proteoglycan binding	17	9	3.1	0.00128	up
+MF	GO:0050840	extracellular matrix binding	24	14	4.37	0.00180	up
+CC	GO:0005615	extracellular space	513	241	88.61	< 1e-30	up
+CC	GO:0005576	extracellular region	970	415	167.56	< 1e-30	up
+CC	GO:0031012	extracellular matrix	162	86	27.98	1.6e-22	up
+CC	GO:0005886	plasma membrane	1740	383	300.56	1.5e-06	up
+CC	GO:0043202	lysosomal lumen	37	18	6.39	1.1e-05	up
+CC	GO:0031092	platelet alpha granule membrane	20	12	3.45	2.2e-05	up
+CC	GO:0005788	endoplasmic reticulum lumen	102	34	17.62	0.00011	up
+CC	GO:0016020	membrane	3074	557	530.99	0.00018	up
+CC	GO:0055120	striated muscle dense body	34	15	5.87	0.00023	up
+CC	GO:0005604	basement membrane	47	20	8.12	0.00025	up
+CC	GO:0005859	muscle myosin complex	10	7	1.73	0.00033	up
+CC	GO:0009897	external side of plasma membrane	52	19	8.98	0.00068	up
+CC	GO:0005616	larval serum protein complex	4	4	0.69	0.00089	up
+CC	GO:1990184	amino acid transport complex	15	8	2.59	0.00158	up
+CC	GO:0005927	muscle tendon junction	19	9	3.28	0.00234	up
+CC	GO:0031430	M band	45	16	7.77	0.00245	up
+CC	GO:0042718	yolk granule	5	4	0.86	0.00382	up
+CC	GO:0098595	perivitelline space	5	4	0.86	0.00382	up
+CC	GO:0005796	Golgi lumen	24	10	4.15	0.00430	up
+CC	GO:0097013	phagocytic vesicle lumen	3	3	0.52	0.00514	up
+CC	GO:0005862	muscle thin filament tropomyosin	3	3	0.52	0.00514	up
+CC	GO:0005863	striated muscle myosin thick filament	3	3	0.52	0.00514	up
+CC	GO:0030428	cell septum	3	3	0.52	0.00514	up
+CC	GO:0031983	vesicle lumen	147	36	25.39	0.00525	up
+CC	GO:0030018	Z disc	83	24	14.34	0.00572	up
+CC	GO:0008076	voltage-gated potassium channel complex	22	10	3.8	0.00965	up
+CC	GO:0005884	actin filament	43	15	7.43	0.01116	up
+CC	GO:0097482	muscle cell postsynaptic specialization	13	6	2.25	0.01497	up
+CC	GO:0045177	apical part of cell	330	75	57	0.01843	up
+CC	GO:0009986	cell surface	222	59	38.35	0.01921	up
+BP	GO:0098656	monoatomic anion transmembrane transport	228	56	25.46	1.4e-07	down
+BP	GO:0015988	energy coupled proton transmembrane tran...	27	11	3.02	7.6e-05	down
+BP	GO:0006820	monoatomic anion transport	351	85	39.2	9.0e-05	down
+BP	GO:0055085	transmembrane transport	807	160	90.12	0.00019	down
+BP	GO:0033572	transferrin transport	22	9	2.46	0.00033	down
+BP	GO:0034220	monoatomic ion transmembrane transport	628	129	70.13	0.00043	down
+BP	GO:0019216	regulation of lipid metabolic process	278	49	31.04	0.00047	down
+BP	GO:0046323	D-glucose import	64	14	7.15	0.00071	down
+BP	GO:1902600	proton transmembrane transport	113	29	12.62	0.00077	down
+BP	GO:1904800	negative regulation of neuron remodeling	3	3	0.34	0.00139	down
+BP	GO:0019287	isopentenyl diphosphate biosynthetic pro...	3	3	0.34	0.00139	down
+BP	GO:0003341	cilium movement	83	18	9.27	0.00146	down
+BP	GO:0071577	zinc ion transmembrane transport	17	7	1.9	0.00163	down
+BP	GO:0050850	positive regulation of calcium-mediated ...	21	7	2.35	0.00163	down
+BP	GO:0008286	insulin receptor signaling pathway	115	20	12.84	0.00166	down
+BP	GO:0050769	positive regulation of neurogenesis	332	44	37.08	0.00169	down
+BP	GO:0009791	post-embryonic development	875	112	97.71	0.00184	down
+BP	GO:0018210	peptidyl-threonine modification	98	12	10.94	0.00194	down
+BP	GO:0070555	response to interleukin-1	72	19	8.04	0.00213	down
+BP	GO:0045851	pH reduction	28	9	3.13	0.00250	down
+BP	GO:0031018	endocrine pancreas development	36	9	4.02	0.00259	down
+BP	GO:0060438	trachea development	28	8	3.13	0.00259	down
+BP	GO:1901571	fatty acid derivative transport	14	6	1.56	0.00259	down
+BP	GO:0061320	pericardial nephrocyte differentiation	10	5	1.12	0.00267	down
+BP	GO:0070328	triglyceride homeostasis	44	12	4.91	0.00277	down
+BP	GO:0097164	ammonium ion metabolic process	107	22	11.95	0.00316	down
+BP	GO:0015711	organic anion transport	284	65	31.71	0.00343	down
+BP	GO:0043069	negative regulation of programmed cell d...	484	61	54.05	0.00402	down
+BP	GO:0042416	dopamine biosynthetic process	10	5	1.12	0.00408	down
+BP	GO:0035626	juvenile hormone mediated signaling path...	7	4	0.78	0.00410	down
+MF	GO:0008509	monoatomic anion transmembrane transport...	193	51	22.27	5.9e-08	down
+MF	GO:0015276	ligand-gated monoatomic ion channel acti...	80	23	9.23	2.1e-05	down
+MF	GO:0015318	inorganic molecular entity transmembrane...	459	97	52.97	2.2e-05	down
+MF	GO:0022839	monoatomic ion-gated channel activity	110	27	12.7	5.9e-05	down
+MF	GO:0005275	amine transmembrane transporter activity	6	5	0.69	0.00011	down
+MF	GO:0004046	aminoacylase activity	6	5	0.69	0.00011	down
+MF	GO:0022857	transmembrane transporter activity	593	129	68.44	0.00016	down
+MF	GO:0035259	nuclear glucocorticoid receptor binding	14	7	1.62	0.00044	down
+MF	GO:0004653	polypeptide N-acetylgalactosaminyltransf...	11	6	1.27	0.00064	down
+MF	GO:0046961	proton-transporting ATPase activity, rot...	19	8	2.19	0.00071	down
+MF	GO:0008553	P-type proton-exporting transporter acti...	8	5	0.92	0.00084	down
+MF	GO:0001228	DNA-binding transcription activator acti...	165	33	19.04	0.00100	down
+MF	GO:0005351	carbohydrate:proton symporter activity	21	9	2.42	0.00106	down
+MF	GO:0015149	hexose transmembrane transporter activit...	21	9	2.42	0.00106	down
+MF	GO:0004879	nuclear receptor activity	25	11	2.89	0.00116	down
+MF	GO:0005385	zinc ion transmembrane transporter activ...	16	7	1.85	0.00193	down
+MF	GO:0008569	minus-end-directed microtubule motor act...	11	5	1.27	0.00514	down
+MF	GO:0046965	nuclear retinoid X receptor binding	11	5	1.27	0.00514	down
+MF	GO:0050897	cobalt ion binding	4	3	0.46	0.00560	down
+MF	GO:0000978	RNA polymerase II cis-regulatory region ...	213	38	24.58	0.00649	down
+MF	GO:0045503	dynein light chain binding	16	6	1.85	0.00669	down
+MF	GO:0043225	ATPase-coupled inorganic anion transmemb...	8	4	0.92	0.00841	down
+MF	GO:0016887	ATP hydrolysis activity	275	45	31.74	0.00906	down
+MF	GO:0045505	dynein intermediate chain binding	22	7	2.54	0.00952	down
+MF	GO:0051427	hormone receptor binding	114	22	13.16	0.01319	down
+MF	GO:0003951	NAD+ kinase activity	2	2	0.23	0.01331	down
+MF	GO:0036143	kringle domain binding	2	2	0.23	0.01331	down
+MF	GO:0004741	[pyruvate dehydrogenase (acetyl-transfer...	2	2	0.23	0.01331	down
+MF	GO:0008158	hedgehog receptor activity	2	2	0.23	0.01331	down
+MF	GO:0030350	iron-responsive element binding	2	2	0.23	0.01331	down
+CC	GO:0033181	plasma membrane proton-transporting V-ty...	17	10	1.89	2.6e-06	down
+CC	GO:0000221	vacuolar proton-transporting V-type ATPa...	9	6	1	0.00012	down
+CC	GO:0016323	basolateral plasma membrane	125	28	13.9	0.00020	down
+CC	GO:0005886	plasma membrane	1740	245	193.44	0.00313	down
+CC	GO:0036156	inner dynein arm	4	3	0.44	0.00502	down
+CC	GO:0016324	apical plasma membrane	190	34	21.12	0.00718	down
+CC	GO:0005765	lysosomal membrane	118	21	13.12	0.00821	down
+CC	GO:0070062	extracellular exosome	59	13	6.56	0.01133	down
+CC	GO:0070369	beta-catenin-TCF7L2 complex	5	3	0.56	0.01152	down
+CC	GO:0097708	intracellular vesicle	975	121	108.39	0.01197	down
+CC	GO:0005921	gap junction	9	4	1	0.01207	down
+CC	GO:1990780	cytoplasmic side of dendritic spine plas...	2	2	0.22	0.01235	down
+CC	GO:0031410	cytoplasmic vesicle	973	119	108.17	0.01833	down
+CC	GO:0045180	basal cortex	15	5	1.67	0.01945	down
+CC	GO:0070821	tertiary granule membrane	21	6	2.33	0.02324	down
+CC	GO:0060170	ciliary membrane	27	7	3	0.02480	down
+CC	GO:0005902	microvillus	45	9	5	0.02507	down
+CC	GO:0036062	presynaptic periactive zone	11	4	1.22	0.02639	down
+CC	GO:0016020	membrane	3074	388	341.74	0.02758	down
+CC	GO:0005759	mitochondrial matrix	342	46	38.02	0.02970	down
+CC	GO:0042645	mitochondrial nucleoid	28	7	3.11	0.02999	down
+CC	GO:0005777	peroxisome	119	22	13.23	0.03187	down
+CC	GO:0005758	mitochondrial intermembrane space	47	11	5.23	0.03280	down
+CC	GO:0097381	photoreceptor disc membrane	7	3	0.78	0.03399	down
+CC	GO:1990130	GATOR1 complex	3	2	0.33	0.03430	down
+CC	GO:0008074	guanylate cyclase complex, soluble	13	4	1.45	0.04779	down
+CC	GO:0030667	secretory granule membrane	133	21	14.79	0.04904	down
+CC	GO:0000164	protein phosphatase type 1 complex	13	4	1.45	0.04990	down
+CC	GO:0032593	insulin-responsive compartment	8	3	0.89	0.04997	down
+CC	GO:0005903	brush border	78	16	8.67	0.05026	down

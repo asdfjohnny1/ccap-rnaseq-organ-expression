@@ -1,0 +1,1435 @@
+
+groupGOTerms: 	GOBPTerm, GOMFTerm, GOCCTerm environments built.
+
+Building most specific GOs .....
+	( 12137 GO terms found. )
+
+Build GO DAG topology ..........
+	( 12538 GO terms and 27398 relations. )
+
+Annotating nodes ...............
+	( 6018 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 7161 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 19:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 18:	3 nodes to be scored	(0 eliminated genes)
+
+	 Level 17:	13 nodes to be scored	(3 eliminated genes)
+
+	 Level 16:	35 nodes to be scored	(12 eliminated genes)
+
+	 Level 15:	56 nodes to be scored	(69 eliminated genes)
+
+	 Level 14:	96 nodes to be scored	(214 eliminated genes)
+
+	 Level 13:	210 nodes to be scored	(537 eliminated genes)
+
+	 Level 12:	416 nodes to be scored	(984 eliminated genes)
+
+	 Level 11:	633 nodes to be scored	(1722 eliminated genes)
+
+	 Level 10:	830 nodes to be scored	(2835 eliminated genes)
+
+	 Level 9:	1011 nodes to be scored	(3682 eliminated genes)
+
+	 Level 8:	1025 nodes to be scored	(4528 eliminated genes)
+
+	 Level 7:	979 nodes to be scored	(5117 eliminated genes)
+
+	 Level 6:	864 nodes to be scored	(5437 eliminated genes)
+
+	 Level 5:	581 nodes to be scored	(5703 eliminated genes)
+
+	 Level 4:	300 nodes to be scored	(5883 eliminated genes)
+
+	 Level 3:	90 nodes to be scored	(5964 eliminated genes)
+
+	 Level 2:	16 nodes to be scored	(5985 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(6013 eliminated genes)
+
+Building most specific GOs .....
+	( 3050 GO terms found. )
+
+Build GO DAG topology ..........
+	( 3152 GO terms and 4105 relations. )
+
+Annotating nodes ...............
+	( 5255 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 1521 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 12:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	8 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	24 nodes to be scored	(2 eliminated genes)
+
+	 Level 9:	60 nodes to be scored	(23 eliminated genes)
+
+	 Level 8:	176 nodes to be scored	(97 eliminated genes)
+
+	 Level 7:	260 nodes to be scored	(630 eliminated genes)
+
+	 Level 6:	377 nodes to be scored	(1745 eliminated genes)
+
+	 Level 5:	312 nodes to be scored	(2492 eliminated genes)
+
+	 Level 4:	222 nodes to be scored	(3529 eliminated genes)
+
+	 Level 3:	61 nodes to be scored	(4430 eliminated genes)
+
+	 Level 2:	18 nodes to be scored	(4900 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(5227 eliminated genes)
+
+Building most specific GOs .....
+	( 1565 GO terms found. )
+
+Build GO DAG topology ..........
+	( 1582 GO terms and 2659 relations. )
+
+Annotating nodes ...............
+	( 5854 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 951 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 13:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 12:	10 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	46 nodes to be scored	(9 eliminated genes)
+
+	 Level 10:	120 nodes to be scored	(27 eliminated genes)
+
+	 Level 9:	154 nodes to be scored	(616 eliminated genes)
+
+	 Level 8:	152 nodes to be scored	(1454 eliminated genes)
+
+	 Level 7:	118 nodes to be scored	(2574 eliminated genes)
+
+	 Level 6:	120 nodes to be scored	(3935 eliminated genes)
+
+	 Level 5:	108 nodes to be scored	(4376 eliminated genes)
+
+	 Level 4:	68 nodes to be scored	(5106 eliminated genes)
+
+	 Level 3:	50 nodes to be scored	(5416 eliminated genes)
+
+	 Level 2:	2 nodes to be scored	(5751 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(5851 eliminated genes)
+
+Building most specific GOs .....
+	( 12137 GO terms found. )
+
+Build GO DAG topology ..........
+	( 12538 GO terms and 27398 relations. )
+
+Annotating nodes ...............
+	( 6018 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 1446 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 15:	6 nodes to be scored	(0 eliminated genes)
+
+	 Level 14:	15 nodes to be scored	(0 eliminated genes)
+
+	 Level 13:	27 nodes to be scored	(189 eliminated genes)
+
+	 Level 12:	47 nodes to be scored	(461 eliminated genes)
+
+	 Level 11:	70 nodes to be scored	(843 eliminated genes)
+
+	 Level 10:	101 nodes to be scored	(1706 eliminated genes)
+
+	 Level 9:	141 nodes to be scored	(2266 eliminated genes)
+
+	 Level 8:	175 nodes to be scored	(2912 eliminated genes)
+
+	 Level 7:	222 nodes to be scored	(3772 eliminated genes)
+
+	 Level 6:	244 nodes to be scored	(4312 eliminated genes)
+
+	 Level 5:	197 nodes to be scored	(5185 eliminated genes)
+
+	 Level 4:	130 nodes to be scored	(5728 eliminated genes)
+
+	 Level 3:	56 nodes to be scored	(5896 eliminated genes)
+
+	 Level 2:	14 nodes to be scored	(5970 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(6013 eliminated genes)
+
+Building most specific GOs .....
+	( 3050 GO terms found. )
+
+Build GO DAG topology ..........
+	( 3152 GO terms and 4105 relations. )
+
+Annotating nodes ...............
+	( 5255 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 155 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 11:	1 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 9:	5 nodes to be scored	(2 eliminated genes)
+
+	 Level 8:	7 nodes to be scored	(3 eliminated genes)
+
+	 Level 7:	12 nodes to be scored	(179 eliminated genes)
+
+	 Level 6:	20 nodes to be scored	(731 eliminated genes)
+
+	 Level 5:	39 nodes to be scored	(1010 eliminated genes)
+
+	 Level 4:	37 nodes to be scored	(1347 eliminated genes)
+
+	 Level 3:	22 nodes to be scored	(2570 eliminated genes)
+
+	 Level 2:	9 nodes to be scored	(3926 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(4866 eliminated genes)
+
+Building most specific GOs .....
+	( 1565 GO terms found. )
+
+Build GO DAG topology ..........
+	( 1582 GO terms and 2659 relations. )
+
+Annotating nodes ...............
+	( 5854 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 119 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 11:	3 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 9:	9 nodes to be scored	(253 eliminated genes)
+
+	 Level 8:	16 nodes to be scored	(268 eliminated genes)
+
+	 Level 7:	17 nodes to be scored	(922 eliminated genes)
+
+	 Level 6:	20 nodes to be scored	(2657 eliminated genes)
+
+	 Level 5:	16 nodes to be scored	(3268 eliminated genes)
+
+	 Level 4:	14 nodes to be scored	(4441 eliminated genes)
+
+	 Level 3:	19 nodes to be scored	(5365 eliminated genes)
+
+	 Level 2:	2 nodes to be scored	(5718 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(5846 eliminated genes)
+'select()' returned 1:1 mapping between keys and columns
+
+Building most specific GOs .....
+	( 12889 GO terms found. )
+
+Build GO DAG topology ..........
+	( 13291 GO terms and 29078 relations. )
+
+Annotating nodes ...............
+	( 7437 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 8613 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 18:	9 nodes to be scored	(0 eliminated genes)
+
+	 Level 17:	25 nodes to be scored	(0 eliminated genes)
+
+	 Level 16:	57 nodes to be scored	(14 eliminated genes)
+
+	 Level 15:	91 nodes to be scored	(92 eliminated genes)
+
+	 Level 14:	135 nodes to be scored	(330 eliminated genes)
+
+	 Level 13:	258 nodes to be scored	(769 eliminated genes)
+
+	 Level 12:	496 nodes to be scored	(1287 eliminated genes)
+
+	 Level 11:	791 nodes to be scored	(2044 eliminated genes)
+
+	 Level 10:	1045 nodes to be scored	(3316 eliminated genes)
+
+	 Level 9:	1261 nodes to be scored	(4384 eliminated genes)
+
+	 Level 8:	1234 nodes to be scored	(5351 eliminated genes)
+
+	 Level 7:	1150 nodes to be scored	(6071 eliminated genes)
+
+	 Level 6:	981 nodes to be scored	(6501 eliminated genes)
+
+	 Level 5:	639 nodes to be scored	(6901 eliminated genes)
+
+	 Level 4:	327 nodes to be scored	(7236 eliminated genes)
+
+	 Level 3:	96 nodes to be scored	(7349 eliminated genes)
+
+	 Level 2:	17 nodes to be scored	(7379 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7427 eliminated genes)
+
+Building most specific GOs .....
+	( 3247 GO terms found. )
+
+Build GO DAG topology ..........
+	( 3349 GO terms and 4362 relations. )
+
+Annotating nodes ...............
+	( 6465 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 1437 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 12:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	8 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	27 nodes to be scored	(2 eliminated genes)
+
+	 Level 9:	76 nodes to be scored	(27 eliminated genes)
+
+	 Level 8:	156 nodes to be scored	(150 eliminated genes)
+
+	 Level 7:	256 nodes to be scored	(820 eliminated genes)
+
+	 Level 6:	316 nodes to be scored	(1988 eliminated genes)
+
+	 Level 5:	294 nodes to be scored	(2894 eliminated genes)
+
+	 Level 4:	219 nodes to be scored	(4210 eliminated genes)
+
+	 Level 3:	63 nodes to be scored	(5364 eliminated genes)
+
+	 Level 2:	19 nodes to be scored	(5968 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(6385 eliminated genes)
+
+Building most specific GOs .....
+	( 1623 GO terms found. )
+
+Build GO DAG topology ..........
+	( 1640 GO terms and 2741 relations. )
+
+Annotating nodes ...............
+	( 7099 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 1025 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 13:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 12:	6 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	46 nodes to be scored	(9 eliminated genes)
+
+	 Level 10:	126 nodes to be scored	(23 eliminated genes)
+
+	 Level 9:	170 nodes to be scored	(691 eliminated genes)
+
+	 Level 8:	169 nodes to be scored	(1589 eliminated genes)
+
+	 Level 7:	133 nodes to be scored	(2879 eliminated genes)
+
+	 Level 6:	127 nodes to be scored	(4422 eliminated genes)
+
+	 Level 5:	113 nodes to be scored	(4996 eliminated genes)
+
+	 Level 4:	72 nodes to be scored	(5926 eliminated genes)
+
+	 Level 3:	58 nodes to be scored	(6335 eliminated genes)
+
+	 Level 2:	2 nodes to be scored	(6894 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7095 eliminated genes)
+
+Building most specific GOs .....
+	( 12889 GO terms found. )
+
+Build GO DAG topology ..........
+	( 13291 GO terms and 29078 relations. )
+
+Annotating nodes ...............
+	( 7437 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 6349 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 19:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 18:	3 nodes to be scored	(0 eliminated genes)
+
+	 Level 17:	12 nodes to be scored	(4 eliminated genes)
+
+	 Level 16:	26 nodes to be scored	(13 eliminated genes)
+
+	 Level 15:	49 nodes to be scored	(69 eliminated genes)
+
+	 Level 14:	80 nodes to be scored	(221 eliminated genes)
+
+	 Level 13:	172 nodes to be scored	(631 eliminated genes)
+
+	 Level 12:	352 nodes to be scored	(1152 eliminated genes)
+
+	 Level 11:	550 nodes to be scored	(1960 eliminated genes)
+
+	 Level 10:	727 nodes to be scored	(3297 eliminated genes)
+
+	 Level 9:	866 nodes to be scored	(4300 eliminated genes)
+
+	 Level 8:	905 nodes to be scored	(5317 eliminated genes)
+
+	 Level 7:	875 nodes to be scored	(6064 eliminated genes)
+
+	 Level 6:	800 nodes to be scored	(6473 eliminated genes)
+
+	 Level 5:	531 nodes to be scored	(6893 eliminated genes)
+
+	 Level 4:	292 nodes to be scored	(7229 eliminated genes)
+
+	 Level 3:	90 nodes to be scored	(7350 eliminated genes)
+
+	 Level 2:	16 nodes to be scored	(7379 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7427 eliminated genes)
+
+Building most specific GOs .....
+	( 3247 GO terms found. )
+
+Build GO DAG topology ..........
+	( 3349 GO terms and 4362 relations. )
+
+Annotating nodes ...............
+	( 6465 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 1291 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 12:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	8 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	14 nodes to be scored	(1 eliminated genes)
+
+	 Level 9:	44 nodes to be scored	(26 eliminated genes)
+
+	 Level 8:	134 nodes to be scored	(115 eliminated genes)
+
+	 Level 7:	214 nodes to be scored	(751 eliminated genes)
+
+	 Level 6:	308 nodes to be scored	(2015 eliminated genes)
+
+	 Level 5:	279 nodes to be scored	(2910 eliminated genes)
+
+	 Level 4:	208 nodes to be scored	(4158 eliminated genes)
+
+	 Level 3:	61 nodes to be scored	(5409 eliminated genes)
+
+	 Level 2:	18 nodes to be scored	(5990 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(6427 eliminated genes)
+
+Building most specific GOs .....
+	( 1623 GO terms found. )
+
+Build GO DAG topology ..........
+	( 1640 GO terms and 2741 relations. )
+
+Annotating nodes ...............
+	( 7099 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 893 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 13:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 12:	10 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	45 nodes to be scored	(9 eliminated genes)
+
+	 Level 10:	110 nodes to be scored	(28 eliminated genes)
+
+	 Level 9:	143 nodes to be scored	(684 eliminated genes)
+
+	 Level 8:	145 nodes to be scored	(1568 eliminated genes)
+
+	 Level 7:	110 nodes to be scored	(2871 eliminated genes)
+
+	 Level 6:	119 nodes to be scored	(4423 eliminated genes)
+
+	 Level 5:	101 nodes to be scored	(4987 eliminated genes)
+
+	 Level 4:	59 nodes to be scored	(5928 eliminated genes)
+
+	 Level 3:	46 nodes to be scored	(6328 eliminated genes)
+
+	 Level 2:	2 nodes to be scored	(6894 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7095 eliminated genes)
+
+Building most specific GOs .....
+	( 12889 GO terms found. )
+
+Build GO DAG topology ..........
+	( 13291 GO terms and 29078 relations. )
+
+Annotating nodes ...............
+	( 7437 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 10865 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 18:	10 nodes to be scored	(0 eliminated genes)
+
+	 Level 17:	34 nodes to be scored	(0 eliminated genes)
+
+	 Level 16:	80 nodes to be scored	(16 eliminated genes)
+
+	 Level 15:	111 nodes to be scored	(111 eliminated genes)
+
+	 Level 14:	184 nodes to be scored	(348 eliminated genes)
+
+	 Level 13:	395 nodes to be scored	(781 eliminated genes)
+
+	 Level 12:	713 nodes to be scored	(1321 eliminated genes)
+
+	 Level 11:	1122 nodes to be scored	(2157 eliminated genes)
+
+	 Level 10:	1353 nodes to be scored	(3449 eliminated genes)
+
+	 Level 9:	1580 nodes to be scored	(4472 eliminated genes)
+
+	 Level 8:	1497 nodes to be scored	(5450 eliminated genes)
+
+	 Level 7:	1411 nodes to be scored	(6140 eliminated genes)
+
+	 Level 6:	1165 nodes to be scored	(6533 eliminated genes)
+
+	 Level 5:	736 nodes to be scored	(6908 eliminated genes)
+
+	 Level 4:	355 nodes to be scored	(7241 eliminated genes)
+
+	 Level 3:	101 nodes to be scored	(7354 eliminated genes)
+
+	 Level 2:	17 nodes to be scored	(7379 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7427 eliminated genes)
+
+Building most specific GOs .....
+	( 3247 GO terms found. )
+
+Build GO DAG topology ..........
+	( 3349 GO terms and 4362 relations. )
+
+Annotating nodes ...............
+	( 6465 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 2187 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 12:	10 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	24 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	47 nodes to be scored	(12 eliminated genes)
+
+	 Level 9:	135 nodes to be scored	(63 eliminated genes)
+
+	 Level 8:	239 nodes to be scored	(186 eliminated genes)
+
+	 Level 7:	381 nodes to be scored	(937 eliminated genes)
+
+	 Level 6:	528 nodes to be scored	(2229 eliminated genes)
+
+	 Level 5:	448 nodes to be scored	(3167 eliminated genes)
+
+	 Level 4:	277 nodes to be scored	(4428 eliminated genes)
+
+	 Level 3:	78 nodes to be scored	(5497 eliminated genes)
+
+	 Level 2:	19 nodes to be scored	(6018 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(6440 eliminated genes)
+
+Building most specific GOs .....
+	( 1623 GO terms found. )
+
+Build GO DAG topology ..........
+	( 1640 GO terms and 2741 relations. )
+
+Annotating nodes ...............
+	( 7099 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 1291 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 13:	1 nodes to be scored	(0 eliminated genes)
+
+	 Level 12:	8 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	46 nodes to be scored	(5 eliminated genes)
+
+	 Level 10:	156 nodes to be scored	(31 eliminated genes)
+
+	 Level 9:	222 nodes to be scored	(699 eliminated genes)
+
+	 Level 8:	234 nodes to be scored	(1686 eliminated genes)
+
+	 Level 7:	170 nodes to be scored	(2949 eliminated genes)
+
+	 Level 6:	161 nodes to be scored	(4448 eliminated genes)
+
+	 Level 5:	132 nodes to be scored	(5010 eliminated genes)
+
+	 Level 4:	87 nodes to be scored	(5946 eliminated genes)
+
+	 Level 3:	71 nodes to be scored	(6343 eliminated genes)
+
+	 Level 2:	2 nodes to be scored	(6897 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7095 eliminated genes)
+
+Building most specific GOs .....
+	( 12889 GO terms found. )
+
+Build GO DAG topology ..........
+	( 13291 GO terms and 29078 relations. )
+
+Annotating nodes ...............
+	( 7437 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 7424 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 19:	1 nodes to be scored	(0 eliminated genes)
+
+	 Level 18:	4 nodes to be scored	(0 eliminated genes)
+
+	 Level 17:	12 nodes to be scored	(2 eliminated genes)
+
+	 Level 16:	33 nodes to be scored	(15 eliminated genes)
+
+	 Level 15:	55 nodes to be scored	(71 eliminated genes)
+
+	 Level 14:	94 nodes to be scored	(273 eliminated genes)
+
+	 Level 13:	194 nodes to be scored	(677 eliminated genes)
+
+	 Level 12:	412 nodes to be scored	(1227 eliminated genes)
+
+	 Level 11:	643 nodes to be scored	(2012 eliminated genes)
+
+	 Level 10:	855 nodes to be scored	(3386 eliminated genes)
+
+	 Level 9:	1079 nodes to be scored	(4397 eliminated genes)
+
+	 Level 8:	1067 nodes to be scored	(5389 eliminated genes)
+
+	 Level 7:	1019 nodes to be scored	(6092 eliminated genes)
+
+	 Level 6:	917 nodes to be scored	(6524 eliminated genes)
+
+	 Level 5:	618 nodes to be scored	(6904 eliminated genes)
+
+	 Level 4:	312 nodes to be scored	(7240 eliminated genes)
+
+	 Level 3:	92 nodes to be scored	(7352 eliminated genes)
+
+	 Level 2:	16 nodes to be scored	(7379 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7427 eliminated genes)
+
+Building most specific GOs .....
+	( 3247 GO terms found. )
+
+Build GO DAG topology ..........
+	( 3349 GO terms and 4362 relations. )
+
+Annotating nodes ...............
+	( 6465 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 1773 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 12:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	5 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	26 nodes to be scored	(7 eliminated genes)
+
+	 Level 9:	83 nodes to be scored	(24 eliminated genes)
+
+	 Level 8:	209 nodes to be scored	(141 eliminated genes)
+
+	 Level 7:	331 nodes to be scored	(843 eliminated genes)
+
+	 Level 6:	437 nodes to be scored	(2183 eliminated genes)
+
+	 Level 5:	356 nodes to be scored	(3116 eliminated genes)
+
+	 Level 4:	238 nodes to be scored	(4352 eliminated genes)
+
+	 Level 3:	67 nodes to be scored	(5458 eliminated genes)
+
+	 Level 2:	18 nodes to be scored	(6011 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(6428 eliminated genes)
+
+Building most specific GOs .....
+	( 1623 GO terms found. )
+
+Build GO DAG topology ..........
+	( 1640 GO terms and 2741 relations. )
+
+Annotating nodes ...............
+	( 7099 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 992 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 13:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 12:	11 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	48 nodes to be scored	(9 eliminated genes)
+
+	 Level 10:	125 nodes to be scored	(29 eliminated genes)
+
+	 Level 9:	160 nodes to be scored	(681 eliminated genes)
+
+	 Level 8:	161 nodes to be scored	(1642 eliminated genes)
+
+	 Level 7:	126 nodes to be scored	(2902 eliminated genes)
+
+	 Level 6:	127 nodes to be scored	(4428 eliminated genes)
+
+	 Level 5:	106 nodes to be scored	(5004 eliminated genes)
+
+	 Level 4:	71 nodes to be scored	(5936 eliminated genes)
+
+	 Level 3:	52 nodes to be scored	(6335 eliminated genes)
+
+	 Level 2:	2 nodes to be scored	(6894 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7095 eliminated genes)
+
+Building most specific GOs .....
+	( 12889 GO terms found. )
+
+Build GO DAG topology ..........
+	( 13291 GO terms and 29078 relations. )
+
+Annotating nodes ...............
+	( 7437 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 10449 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 19:	1 nodes to be scored	(0 eliminated genes)
+
+	 Level 18:	10 nodes to be scored	(0 eliminated genes)
+
+	 Level 17:	29 nodes to be scored	(2 eliminated genes)
+
+	 Level 16:	71 nodes to be scored	(19 eliminated genes)
+
+	 Level 15:	104 nodes to be scored	(96 eliminated genes)
+
+	 Level 14:	173 nodes to be scored	(315 eliminated genes)
+
+	 Level 13:	371 nodes to be scored	(749 eliminated genes)
+
+	 Level 12:	674 nodes to be scored	(1307 eliminated genes)
+
+	 Level 11:	1050 nodes to be scored	(2123 eliminated genes)
+
+	 Level 10:	1285 nodes to be scored	(3409 eliminated genes)
+
+	 Level 9:	1493 nodes to be scored	(4446 eliminated genes)
+
+	 Level 8:	1452 nodes to be scored	(5440 eliminated genes)
+
+	 Level 7:	1370 nodes to be scored	(6128 eliminated genes)
+
+	 Level 6:	1157 nodes to be scored	(6531 eliminated genes)
+
+	 Level 5:	737 nodes to be scored	(6908 eliminated genes)
+
+	 Level 4:	352 nodes to be scored	(7242 eliminated genes)
+
+	 Level 3:	102 nodes to be scored	(7354 eliminated genes)
+
+	 Level 2:	17 nodes to be scored	(7379 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7427 eliminated genes)
+
+Building most specific GOs .....
+	( 3247 GO terms found. )
+
+Build GO DAG topology ..........
+	( 3349 GO terms and 4362 relations. )
+
+Annotating nodes ...............
+	( 6465 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 2042 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 12:	12 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	25 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	42 nodes to be scored	(19 eliminated genes)
+
+	 Level 9:	106 nodes to be scored	(65 eliminated genes)
+
+	 Level 8:	208 nodes to be scored	(177 eliminated genes)
+
+	 Level 7:	359 nodes to be scored	(877 eliminated genes)
+
+	 Level 6:	515 nodes to be scored	(2204 eliminated genes)
+
+	 Level 5:	427 nodes to be scored	(3156 eliminated genes)
+
+	 Level 4:	256 nodes to be scored	(4432 eliminated genes)
+
+	 Level 3:	72 nodes to be scored	(5485 eliminated genes)
+
+	 Level 2:	19 nodes to be scored	(6014 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(6434 eliminated genes)
+
+Building most specific GOs .....
+	( 1623 GO terms found. )
+
+Build GO DAG topology ..........
+	( 1640 GO terms and 2741 relations. )
+
+Annotating nodes ...............
+	( 7099 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 1147 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 12:	7 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	42 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	137 nodes to be scored	(22 eliminated genes)
+
+	 Level 9:	188 nodes to be scored	(685 eliminated genes)
+
+	 Level 8:	201 nodes to be scored	(1667 eliminated genes)
+
+	 Level 7:	154 nodes to be scored	(2919 eliminated genes)
+
+	 Level 6:	152 nodes to be scored	(4424 eliminated genes)
+
+	 Level 5:	120 nodes to be scored	(5012 eliminated genes)
+
+	 Level 4:	78 nodes to be scored	(5949 eliminated genes)
+
+	 Level 3:	65 nodes to be scored	(6342 eliminated genes)
+
+	 Level 2:	2 nodes to be scored	(6897 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7095 eliminated genes)
+
+Building most specific GOs .....
+	( 12889 GO terms found. )
+
+Build GO DAG topology ..........
+	( 13291 GO terms and 29078 relations. )
+
+Annotating nodes ...............
+	( 7437 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 8075 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 18:	3 nodes to be scored	(0 eliminated genes)
+
+	 Level 17:	10 nodes to be scored	(0 eliminated genes)
+
+	 Level 16:	37 nodes to be scored	(11 eliminated genes)
+
+	 Level 15:	63 nodes to be scored	(65 eliminated genes)
+
+	 Level 14:	93 nodes to be scored	(294 eliminated genes)
+
+	 Level 13:	208 nodes to be scored	(705 eliminated genes)
+
+	 Level 12:	432 nodes to be scored	(1242 eliminated genes)
+
+	 Level 11:	720 nodes to be scored	(2011 eliminated genes)
+
+	 Level 10:	970 nodes to be scored	(3256 eliminated genes)
+
+	 Level 9:	1174 nodes to be scored	(4387 eliminated genes)
+
+	 Level 8:	1181 nodes to be scored	(5395 eliminated genes)
+
+	 Level 7:	1120 nodes to be scored	(6098 eliminated genes)
+
+	 Level 6:	984 nodes to be scored	(6528 eliminated genes)
+
+	 Level 5:	645 nodes to be scored	(6909 eliminated genes)
+
+	 Level 4:	325 nodes to be scored	(7243 eliminated genes)
+
+	 Level 3:	92 nodes to be scored	(7353 eliminated genes)
+
+	 Level 2:	17 nodes to be scored	(7379 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7427 eliminated genes)
+
+Building most specific GOs .....
+	( 3247 GO terms found. )
+
+Build GO DAG topology ..........
+	( 3349 GO terms and 4362 relations. )
+
+Annotating nodes ...............
+	( 6465 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 1829 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 12:	5 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	8 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	37 nodes to be scored	(11 eliminated genes)
+
+	 Level 9:	101 nodes to be scored	(34 eliminated genes)
+
+	 Level 8:	201 nodes to be scored	(162 eliminated genes)
+
+	 Level 7:	331 nodes to be scored	(874 eliminated genes)
+
+	 Level 6:	458 nodes to be scored	(2162 eliminated genes)
+
+	 Level 5:	375 nodes to be scored	(3075 eliminated genes)
+
+	 Level 4:	229 nodes to be scored	(4367 eliminated genes)
+
+	 Level 3:	65 nodes to be scored	(5476 eliminated genes)
+
+	 Level 2:	18 nodes to be scored	(6012 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(6434 eliminated genes)
+
+Building most specific GOs .....
+	( 1623 GO terms found. )
+
+Build GO DAG topology ..........
+	( 1640 GO terms and 2741 relations. )
+
+Annotating nodes ...............
+	( 7099 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 934 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 13:	1 nodes to be scored	(0 eliminated genes)
+
+	 Level 12:	12 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	46 nodes to be scored	(5 eliminated genes)
+
+	 Level 10:	104 nodes to be scored	(34 eliminated genes)
+
+	 Level 9:	153 nodes to be scored	(648 eliminated genes)
+
+	 Level 8:	160 nodes to be scored	(1530 eliminated genes)
+
+	 Level 7:	126 nodes to be scored	(2779 eliminated genes)
+
+	 Level 6:	114 nodes to be scored	(4422 eliminated genes)
+
+	 Level 5:	100 nodes to be scored	(4998 eliminated genes)
+
+	 Level 4:	61 nodes to be scored	(5935 eliminated genes)
+
+	 Level 3:	54 nodes to be scored	(6333 eliminated genes)
+
+	 Level 2:	2 nodes to be scored	(6896 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7095 eliminated genes)
+
+Building most specific GOs .....
+	( 12889 GO terms found. )
+
+Build GO DAG topology ..........
+	( 13291 GO terms and 29078 relations. )
+
+Annotating nodes ...............
+	( 7437 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 6601 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 18:	1 nodes to be scored	(0 eliminated genes)
+
+	 Level 17:	7 nodes to be scored	(0 eliminated genes)
+
+	 Level 16:	20 nodes to be scored	(2 eliminated genes)
+
+	 Level 15:	42 nodes to be scored	(56 eliminated genes)
+
+	 Level 14:	78 nodes to be scored	(241 eliminated genes)
+
+	 Level 13:	157 nodes to be scored	(608 eliminated genes)
+
+	 Level 12:	320 nodes to be scored	(1189 eliminated genes)
+
+	 Level 11:	539 nodes to be scored	(1878 eliminated genes)
+
+	 Level 10:	753 nodes to be scored	(3222 eliminated genes)
+
+	 Level 9:	946 nodes to be scored	(4284 eliminated genes)
+
+	 Level 8:	964 nodes to be scored	(5289 eliminated genes)
+
+	 Level 7:	955 nodes to be scored	(5924 eliminated genes)
+
+	 Level 6:	859 nodes to be scored	(6447 eliminated genes)
+
+	 Level 5:	563 nodes to be scored	(6860 eliminated genes)
+
+	 Level 4:	296 nodes to be scored	(7228 eliminated genes)
+
+	 Level 3:	84 nodes to be scored	(7347 eliminated genes)
+
+	 Level 2:	16 nodes to be scored	(7379 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7427 eliminated genes)
+
+Building most specific GOs .....
+	( 3247 GO terms found. )
+
+Build GO DAG topology ..........
+	( 3349 GO terms and 4362 relations. )
+
+Annotating nodes ...............
+	( 6465 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 1260 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 12:	1 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	17 nodes to be scored	(1 eliminated genes)
+
+	 Level 9:	58 nodes to be scored	(9 eliminated genes)
+
+	 Level 8:	135 nodes to be scored	(81 eliminated genes)
+
+	 Level 7:	216 nodes to be scored	(759 eliminated genes)
+
+	 Level 6:	295 nodes to be scored	(1998 eliminated genes)
+
+	 Level 5:	279 nodes to be scored	(2816 eliminated genes)
+
+	 Level 4:	188 nodes to be scored	(4132 eliminated genes)
+
+	 Level 3:	52 nodes to be scored	(5320 eliminated genes)
+
+	 Level 2:	16 nodes to be scored	(5954 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(6389 eliminated genes)
+
+Building most specific GOs .....
+	( 1623 GO terms found. )
+
+Build GO DAG topology ..........
+	( 1640 GO terms and 2741 relations. )
+
+Annotating nodes ...............
+	( 7099 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 712 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 13:	1 nodes to be scored	(0 eliminated genes)
+
+	 Level 12:	5 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	28 nodes to be scored	(5 eliminated genes)
+
+	 Level 10:	69 nodes to be scored	(19 eliminated genes)
+
+	 Level 9:	114 nodes to be scored	(590 eliminated genes)
+
+	 Level 8:	121 nodes to be scored	(1335 eliminated genes)
+
+	 Level 7:	98 nodes to be scored	(2595 eliminated genes)
+
+	 Level 6:	102 nodes to be scored	(4387 eliminated genes)
+
+	 Level 5:	78 nodes to be scored	(4976 eliminated genes)
+
+	 Level 4:	49 nodes to be scored	(5931 eliminated genes)
+
+	 Level 3:	44 nodes to be scored	(6329 eliminated genes)
+
+	 Level 2:	2 nodes to be scored	(6894 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7095 eliminated genes)
+'select()' returned 1:1 mapping between keys and columns
+
+Building most specific GOs .....
+	( 12889 GO terms found. )
+
+Build GO DAG topology ..........
+	( 13291 GO terms and 29078 relations. )
+
+Annotating nodes ...............
+	( 7437 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 5466 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 18:	1 nodes to be scored	(0 eliminated genes)
+
+	 Level 17:	12 nodes to be scored	(0 eliminated genes)
+
+	 Level 16:	28 nodes to be scored	(8 eliminated genes)
+
+	 Level 15:	48 nodes to be scored	(80 eliminated genes)
+
+	 Level 14:	73 nodes to be scored	(225 eliminated genes)
+
+	 Level 13:	130 nodes to be scored	(624 eliminated genes)
+
+	 Level 12:	227 nodes to be scored	(1114 eliminated genes)
+
+	 Level 11:	408 nodes to be scored	(1731 eliminated genes)
+
+	 Level 10:	553 nodes to be scored	(2985 eliminated genes)
+
+	 Level 9:	753 nodes to be scored	(4102 eliminated genes)
+
+	 Level 8:	821 nodes to be scored	(5120 eliminated genes)
+
+	 Level 7:	775 nodes to be scored	(5883 eliminated genes)
+
+	 Level 6:	747 nodes to be scored	(6395 eliminated genes)
+
+	 Level 5:	516 nodes to be scored	(6832 eliminated genes)
+
+	 Level 4:	271 nodes to be scored	(7223 eliminated genes)
+
+	 Level 3:	86 nodes to be scored	(7343 eliminated genes)
+
+	 Level 2:	16 nodes to be scored	(7375 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7427 eliminated genes)
+
+Building most specific GOs .....
+	( 3247 GO terms found. )
+
+Build GO DAG topology ..........
+	( 3349 GO terms and 4362 relations. )
+
+Annotating nodes ...............
+	( 6465 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 883 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 12:	1 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	6 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	12 nodes to be scored	(1 eliminated genes)
+
+	 Level 9:	24 nodes to be scored	(14 eliminated genes)
+
+	 Level 8:	72 nodes to be scored	(86 eliminated genes)
+
+	 Level 7:	129 nodes to be scored	(598 eliminated genes)
+
+	 Level 6:	199 nodes to be scored	(1794 eliminated genes)
+
+	 Level 5:	215 nodes to be scored	(2575 eliminated genes)
+
+	 Level 4:	159 nodes to be scored	(3877 eliminated genes)
+
+	 Level 3:	50 nodes to be scored	(5172 eliminated genes)
+
+	 Level 2:	15 nodes to be scored	(5885 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(6399 eliminated genes)
+
+Building most specific GOs .....
+	( 1623 GO terms found. )
+
+Build GO DAG topology ..........
+	( 1640 GO terms and 2741 relations. )
+
+Annotating nodes ...............
+	( 7099 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 556 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 12:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	19 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	46 nodes to be scored	(3 eliminated genes)
+
+	 Level 9:	72 nodes to be scored	(542 eliminated genes)
+
+	 Level 8:	106 nodes to be scored	(1262 eliminated genes)
+
+	 Level 7:	87 nodes to be scored	(2418 eliminated genes)
+
+	 Level 6:	82 nodes to be scored	(4338 eliminated genes)
+
+	 Level 5:	55 nodes to be scored	(4966 eliminated genes)
+
+	 Level 4:	49 nodes to be scored	(5907 eliminated genes)
+
+	 Level 3:	35 nodes to be scored	(6321 eliminated genes)
+
+	 Level 2:	2 nodes to be scored	(6895 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7095 eliminated genes)
+'select()' returned 1:1 mapping between keys and columns
+
+Building most specific GOs .....
+	( 12889 GO terms found. )
+
+Build GO DAG topology ..........
+	( 13291 GO terms and 29078 relations. )
+
+Annotating nodes ...............
+	( 7437 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 7882 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 18:	3 nodes to be scored	(0 eliminated genes)
+
+	 Level 17:	11 nodes to be scored	(0 eliminated genes)
+
+	 Level 16:	46 nodes to be scored	(5 eliminated genes)
+
+	 Level 15:	80 nodes to be scored	(62 eliminated genes)
+
+	 Level 14:	125 nodes to be scored	(257 eliminated genes)
+
+	 Level 13:	235 nodes to be scored	(661 eliminated genes)
+
+	 Level 12:	435 nodes to be scored	(1136 eliminated genes)
+
+	 Level 11:	715 nodes to be scored	(1834 eliminated genes)
+
+	 Level 10:	935 nodes to be scored	(3009 eliminated genes)
+
+	 Level 9:	1090 nodes to be scored	(4064 eliminated genes)
+
+	 Level 8:	1135 nodes to be scored	(5161 eliminated genes)
+
+	 Level 7:	1077 nodes to be scored	(5935 eliminated genes)
+
+	 Level 6:	949 nodes to be scored	(6448 eliminated genes)
+
+	 Level 5:	626 nodes to be scored	(6883 eliminated genes)
+
+	 Level 4:	306 nodes to be scored	(7230 eliminated genes)
+
+	 Level 3:	96 nodes to be scored	(7351 eliminated genes)
+
+	 Level 2:	17 nodes to be scored	(7379 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7427 eliminated genes)
+
+Building most specific GOs .....
+	( 3247 GO terms found. )
+
+Build GO DAG topology ..........
+	( 3349 GO terms and 4362 relations. )
+
+Annotating nodes ...............
+	( 6465 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 1235 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 12:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	10 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	15 nodes to be scored	(6 eliminated genes)
+
+	 Level 9:	47 nodes to be scored	(37 eliminated genes)
+
+	 Level 8:	110 nodes to be scored	(113 eliminated genes)
+
+	 Level 7:	191 nodes to be scored	(747 eliminated genes)
+
+	 Level 6:	313 nodes to be scored	(1932 eliminated genes)
+
+	 Level 5:	282 nodes to be scored	(2778 eliminated genes)
+
+	 Level 4:	191 nodes to be scored	(4112 eliminated genes)
+
+	 Level 3:	57 nodes to be scored	(5311 eliminated genes)
+
+	 Level 2:	16 nodes to be scored	(5967 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(6352 eliminated genes)
+
+Building most specific GOs .....
+	( 1623 GO terms found. )
+
+Build GO DAG topology ..........
+	( 1640 GO terms and 2741 relations. )
+
+Annotating nodes ...............
+	( 7099 genes annotated to the GO terms. )
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 665 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 11:	28 nodes to be scored	(0 eliminated genes)
+
+	 Level 10:	62 nodes to be scored	(0 eliminated genes)
+
+	 Level 9:	94 nodes to be scored	(596 eliminated genes)
+
+	 Level 8:	108 nodes to be scored	(1273 eliminated genes)
+
+	 Level 7:	104 nodes to be scored	(2526 eliminated genes)
+
+	 Level 6:	101 nodes to be scored	(4289 eliminated genes)
+
+	 Level 5:	76 nodes to be scored	(4945 eliminated genes)
+
+	 Level 4:	43 nodes to be scored	(5888 eliminated genes)
+
+	 Level 3:	46 nodes to be scored	(6336 eliminated genes)
+
+	 Level 2:	2 nodes to be scored	(6889 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(7095 eliminated genes)
+'select()' returned 1:1 mapping between keys and columns

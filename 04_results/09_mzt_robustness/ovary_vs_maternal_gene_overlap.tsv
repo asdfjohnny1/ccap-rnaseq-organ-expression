@@ -1,0 +1,7 @@
+ovary_set	maternal_set	n_universe	n_ovary	n_maternal	n_overlap	pct_of_maternal_in_ovary_set	odds_ratio	p_value
+Expressed in ovary	Expressed in unfertilised egg	11875	8448	6924	6874	99.27787406123628	295.88152949785706	0
+Expressed in ovary	Higher in unfertilised than 1 h embryo	11875	8448	2020	1901	94.10891089108911	8.069143946192192	3.751191249350122e-173
+Expressed in ovary	Maternal decay module	11875	8448	690	690	100	Inf	2.3513832126040203e-106
+Higher in ovary than testes	Expressed in unfertilised egg	11875	3296	6924	2963	42.79318313113807	10.372652042042395	0
+Higher in ovary than testes	Higher in unfertilised than 1 h embryo	11875	3296	2020	777	38.46534653465346	1.8204304470603452	1.541260419402103e-30
+Higher in ovary than testes	Maternal decay module	11875	3296	690	495	71.73913043478261	7.59659077328929	7.15488388102952e-136
